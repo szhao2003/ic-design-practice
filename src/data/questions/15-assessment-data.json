@@ -1,0 +1,2562 @@
+[
+  {
+    "id": "ADAPTED-ASSESS-DATA-001",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "A业务2024年同比增长",
+    "promptMd": "**材料一：研发服务收入**\n\n单位：万元。数据为本项目自拟教学材料，不代表任何企业。年度间口径一致。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-sales.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 年度 | A业务 | B业务 |\n|---|---|---|\n| 2022 | 80 | 120 |\n| 2023 | 100 | 150 |\n| 2024 | 150 | 180 |\n\n2024年A业务收入同比增长率是多少百分比？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "25"
+      },
+      {
+        "id": "B",
+        "textMd": "50"
+      },
+      {
+        "id": "C",
+        "textMd": "33.33"
+      },
+      {
+        "id": "D",
+        "textMd": "20"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。误用2023年相对2022年的A增速。",
+      "B": "正确。同比基期是2023年A业务100，增长量150−100=50，增长率50÷100=50%。分母不是2024年的150。",
+      "C": "错误。用了现期作分母。",
+      "D": "错误。套用了总收入而非A业务。"
+    },
+    "explanationMd": "**答案：B。**\n\n同比基期是2023年A业务100，增长量150−100=50，增长率50÷100=50%。分母不是2024年的150。\n\n**快速方法：**先圈定同一业务相邻年份，再算增量/基期。",
+    "commonMistakes": [
+      "用了现期作分母。",
+      "套用了总收入而非A业务。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "同比增速"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "同比增速",
+      "materialId": "sales"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-002",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "A贡献了多少新增收入",
+    "promptMd": "**材料一：研发服务收入**\n\n单位：万元。数据为本项目自拟教学材料，不代表任何企业。年度间口径一致。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-sales.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 年度 | A业务 | B业务 |\n|---|---|---|\n| 2022 | 80 | 120 |\n| 2023 | 100 | 150 |\n| 2024 | 150 | 180 |\n\n2024年相对2023年总收入增加额中，A业务贡献比例是多少百分比？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "37.5"
+      },
+      {
+        "id": "B",
+        "textMd": "45.45"
+      },
+      {
+        "id": "C",
+        "textMd": "62.5"
+      },
+      {
+        "id": "D",
+        "textMd": "50"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。这是B增长30/80。",
+      "B": "错误。这是A现期占总收入比例。",
+      "C": "正确。总增长330−250=80，A增长50，因此贡献率50÷80=62.5%。这衡量增长额的构成，不是现期收入的构成。",
+      "D": "错误。把A的增速当贡献率。"
+    },
+    "explanationMd": "**答案：C。**\n\n总增长330−250=80，A增长50，因此贡献率50÷80=62.5%。这衡量增长额的构成，不是现期收入的构成。\n\n**快速方法：**贡献率的分子分母都要用“增量”。\n\n**结果检查：**正确。总增长330−250=80，A增长50，因此贡献率50÷80=62.5%。这衡量增长额的构成，不是现期收入的构成。 错误。把A的增速当贡献率。",
+    "commonMistakes": [
+      "把A的增速当贡献率。",
+      "这是B增长30/80。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "增长贡献"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "增长贡献",
+      "materialId": "sales"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-003",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "两年累计增幅",
+    "promptMd": "**材料一：研发服务收入**\n\n单位：万元。数据为本项目自拟教学材料，不代表任何企业。年度间口径一致。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-sales.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 年度 | A业务 | B业务 |\n|---|---|---|\n| 2022 | 80 | 120 |\n| 2023 | 100 | 150 |\n| 2024 | 150 | 180 |\n\n2024年总收入相对2022年累计增长率是多少百分比？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "32.5"
+      },
+      {
+        "id": "B",
+        "textMd": "40"
+      },
+      {
+        "id": "C",
+        "textMd": "25"
+      },
+      {
+        "id": "D",
+        "textMd": "65"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。把累计增幅简单除以2。",
+      "B": "错误。只比较两年绝对增量的一部分。",
+      "C": "错误。用了2023年同比2022年的总增幅。",
+      "D": "正确。2022总额200，2024总额330，累计增长(330−200)/200=65%。中间年份不参与分母，也不能把65%直接称为年均增长率。"
+    },
+    "explanationMd": "**答案：D。**\n\n2022总额200，2024总额330，累计增长(330−200)/200=65%。中间年份不参与分母，也不能把65%直接称为年均增长率。\n\n**快速方法：**跨年累计只比两端；若问年均才另开方。",
+    "commonMistakes": [
+      "把累计增幅简单除以2。",
+      "只比较两年绝对增量的一部分。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "两年复合增长"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "两年复合增长",
+      "materialId": "sales"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-004",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "已知同比反求上一年",
+    "promptMd": "**材料一：研发服务收入**\n\n单位：万元。数据为本项目自拟教学材料，不代表任何企业。年度间口径一致。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-sales.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 年度 | A业务 | B业务 |\n|---|---|---|\n| 2022 | 80 | 120 |\n| 2023 | 100 | 150 |\n| 2024 | 150 | 180 |\n\n若2022年B业务收入比2021年增长20%，则2021年B业务收入是多少万元？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "100"
+      },
+      {
+        "id": "B",
+        "textMd": "96"
+      },
+      {
+        "id": "C",
+        "textMd": "144"
+      },
+      {
+        "id": "D",
+        "textMd": "120"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。现期120=基期×1.2，所以基期=120÷1.2=100。不能从现期直接减去现期的20%，因为增长率以基期为分母。",
+      "B": "错误。用120×0.8倒推。",
+      "C": "错误。反而把现期继续增长20%。",
+      "D": "错误。忽略了增长条件。"
+    },
+    "explanationMd": "**答案：A。**\n\n现期120=基期×1.2，所以基期=120÷1.2=100。不能从现期直接减去现期的20%，因为增长率以基期为分母。\n\n**快速方法：**先写现期=基期×(1+增速)。\n\n**结果检查：**正确。现期120=基期×1.2，所以基期=120÷1.2=100。不能从现期直接减去现期的20%，因为增长率以基期为分母。 错误。用120×0.8倒推。",
+    "commonMistakes": [
+      "用120×0.8倒推。",
+      "反而把现期继续增长20%。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "反推基期"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "反推基期",
+      "materialId": "sales"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-005",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "两业务差距是否扩大",
+    "promptMd": "**材料一：研发服务收入**\n\n单位：万元。数据为本项目自拟教学材料，不代表任何企业。年度间口径一致。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-sales.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 年度 | A业务 | B业务 |\n|---|---|---|\n| 2022 | 80 | 120 |\n| 2023 | 100 | 150 |\n| 2024 | 150 | 180 |\n\n2024年B与A的收入差额，比2022年缩小了多少万元？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "20"
+      },
+      {
+        "id": "B",
+        "textMd": "10"
+      },
+      {
+        "id": "C",
+        "textMd": "30"
+      },
+      {
+        "id": "D",
+        "textMd": "40"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。把A两年的增量与B增量算错。",
+      "B": "正确。2022差额40，2024差额30，缩小40−30=10万元。两业务各自都增长，但差额可以缩小，不能从单一业务增长方向推断差距。",
+      "C": "错误。给出的是现期差额。",
+      "D": "错误。给出的是基期差额。"
+    },
+    "explanationMd": "**答案：B。**\n\n2022差额40，2024差额30，缩小40−30=10万元。两业务各自都增长，但差额可以缩小，不能从单一业务增长方向推断差距。\n\n**快速方法：**先各算一次差，再算“差的差”。",
+    "commonMistakes": [
+      "给出的是现期差额。",
+      "给出的是基期差额。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "业务结构"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "业务结构",
+      "materialId": "sales"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-006",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "两地合并的合格率",
+    "promptMd": "**材料二：两地培训**\n\n人数均为不重复实际参训人数，合格者属于参训者。数据自拟。\n\n| 地点 | 参训人数 | 合格人数 |\n|---|---|---|\n| 东区 | 120 | 90 |\n| 西区 | 80 | 72 |\n\n东、西区合并合格率是多少百分比？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "75"
+      },
+      {
+        "id": "B",
+        "textMd": "90"
+      },
+      {
+        "id": "C",
+        "textMd": "81"
+      },
+      {
+        "id": "D",
+        "textMd": "82.5"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。只用了东区。",
+      "B": "错误。只用了西区。",
+      "C": "正确。合并合格162、参训200，合格率162/200=81%。不能直接平均75%和90%，因为两区人数不同。",
+      "D": "错误。直接平均两区比率。"
+    },
+    "explanationMd": "**答案：C。**\n\n合并合格162、参训200，合格率162/200=81%。不能直接平均75%和90%，因为两区人数不同。\n\n**快速方法：**先合并人数；或以参训人数作权重。\n\n**结果检查：**正确。合并合格162、参训200，合格率162/200=81%。不能直接平均75%和90%，因为两区人数不同。 错误。直接平均两区比率。",
+    "commonMistakes": [
+      "直接平均两区比率。",
+      "只用了东区。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "加权合格率"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "加权合格率",
+      "materialId": "teams"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-007",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "两地合格率差",
+    "promptMd": "**材料二：两地培训**\n\n人数均为不重复实际参训人数，合格者属于参训者。数据自拟。\n\n| 地点 | 参训人数 | 合格人数 |\n|---|---|---|\n| 东区 | 120 | 90 |\n| 西区 | 80 | 72 |\n\n西区合格率比东区高多少个百分点？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "20"
+      },
+      {
+        "id": "B",
+        "textMd": "18"
+      },
+      {
+        "id": "C",
+        "textMd": "12"
+      },
+      {
+        "id": "D",
+        "textMd": "15"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。算的是相对提升率。",
+      "B": "错误。错误比较了合格人数差。",
+      "C": "错误。用错了某一区分母。",
+      "D": "正确。西区90%，东区75%，相差15个百分点。相对提升率是15/75=20%，与百分点差不同。"
+    },
+    "explanationMd": "**答案：D。**\n\n西区90%，东区75%，相差15个百分点。相对提升率是15/75=20%，与百分点差不同。\n\n**快速方法：**两个百分率直接相减得到百分点。\n\n**结果检查：**正确。西区90%，东区75%，相差15个百分点。相对提升率是15/75=20%，与百分点差不同。 错误。算的是相对提升率。",
+    "commonMistakes": [
+      "算的是相对提升率。",
+      "错误比较了合格人数差。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "百分点差"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "百分点差",
+      "materialId": "teams"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-008",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "全体达标还差几人",
+    "promptMd": "**材料二：两地培训**\n\n人数均为不重复实际参训人数，合格者属于参训者。数据自拟。\n\n| 地点 | 参训人数 | 合格人数 |\n|---|---|---|\n| 东区 | 120 | 90 |\n| 西区 | 80 | 72 |\n\n保持参训总人数不变，若希望合并合格率至少达到85%，至少还需新增多少名合格者？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "8"
+      },
+      {
+        "id": "B",
+        "textMd": "10"
+      },
+      {
+        "id": "C",
+        "textMd": "17"
+      },
+      {
+        "id": "D",
+        "textMd": "4"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。总人数200，85%要求170人合格，已有162，至少新增8人。新增者从未合格者中转为合格，总人数不增加。",
+      "B": "错误。误把目标按新增人数变化。",
+      "C": "错误。将85%当作新增85人。",
+      "D": "错误。漏算一半缺口。"
+    },
+    "explanationMd": "**答案：A。**\n\n总人数200，85%要求170人合格，已有162，至少新增8人。新增者从未合格者中转为合格，总人数不增加。\n\n**快速方法：**目标人数减已合格人数，先将比例转成人数。\n\n**结果检查：**正确。总人数200，85%要求170人合格，已有162，至少新增8人。新增者从未合格者中转为合格，总人数不增加。 错误。误把目标按新增人数变化。",
+    "commonMistakes": [
+      "误把目标按新增人数变化。",
+      "将85%当作新增85人。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "补足目标"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "补足目标",
+      "materialId": "teams"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-009",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "不合格者中哪区占多少",
+    "promptMd": "**材料二：两地培训**\n\n人数均为不重复实际参训人数，合格者属于参训者。数据自拟。\n\n| 地点 | 参训人数 | 合格人数 |\n|---|---|---|\n| 东区 | 120 | 90 |\n| 西区 | 80 | 72 |\n\n全部未合格人员中，东区占多少百分比？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "21.05"
+      },
+      {
+        "id": "B",
+        "textMd": "78.95"
+      },
+      {
+        "id": "C",
+        "textMd": "60"
+      },
+      {
+        "id": "D",
+        "textMd": "75"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。这是西区未合格占比。",
+      "B": "正确。东区未合格30，西区8，总38；东区占30/38≈78.95%。分母是未合格总数，不是全部参训人数。",
+      "C": "错误。用了东区参训占比。",
+      "D": "错误。用了东区合格率。"
+    },
+    "explanationMd": "**答案：B。**\n\n东区未合格30，西区8，总38；东区占30/38≈78.95%。分母是未合格总数，不是全部参训人数。\n\n**快速方法：**题目限定的子群体就是新总体，重新确定分母。\n\n**结果检查：**正确。东区未合格30，西区8，总38；东区占30/38≈78.95%。分母是未合格总数，不是全部参训人数。 错误。用了东区参训占比。",
+    "commonMistakes": [
+      "用了东区参训占比。",
+      "用了东区合格率。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "未通过比"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "未通过比",
+      "materialId": "teams"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-010",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "新增一组后的比例",
+    "promptMd": "**材料二：两地培训**\n\n人数均为不重复实际参训人数，合格者属于参训者。数据自拟。\n\n| 地点 | 参训人数 | 合格人数 |\n|---|---|---|\n| 东区 | 120 | 90 |\n| 西区 | 80 | 72 |\n\n另有南区100人全部参训，若三地合并合格率恰为84%，南区应有多少人合格？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "81"
+      },
+      {
+        "id": "B",
+        "textMd": "96"
+      },
+      {
+        "id": "C",
+        "textMd": "90"
+      },
+      {
+        "id": "D",
+        "textMd": "84"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。沿用了原合并比例。",
+      "B": "错误。将原人数或目标合计弄错。",
+      "C": "正确。三地总人数300，目标合格252，已有两地162，南区需90。南区自己的90%与合并84%并不矛盾，原两地合格率较低。",
+      "D": "错误。直接把合并比例套给南区。"
+    },
+    "explanationMd": "**答案：C。**\n\n三地总人数300，目标合格252，已有两地162，南区需90。南区自己的90%与合并84%并不矛盾，原两地合格率较低。\n\n**快速方法：**先算三地目标合格数，再扣两地已知数。\n\n**结果检查：**正确。三地总人数300，目标合格252，已有两地162，南区需90。南区自己的90%与合并84%并不矛盾，原两地合格率较低。 错误。直接把合并比例套给南区。",
+    "commonMistakes": [
+      "直接把合并比例套给南区。",
+      "沿用了原合并比例。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "比例反求"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "比例反求",
+      "materialId": "teams"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-011",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "下降月份的环比",
+    "promptMd": "**材料三：服务站月度访问**\n\n单位：千人次；同一人多次访问分别计次，不能推导独立用户数。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-visits.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 月份 | 访问量 |\n|---|---|\n| 1月 | 40 |\n| 2月 | 50 |\n| 3月 | 45 |\n| 4月 | 60 |\n| 5月 | 55 |\n| 6月 | 70 |\n\n3月访问量相对2月环比下降率是多少百分比？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "11.11"
+      },
+      {
+        "id": "B",
+        "textMd": "12.5"
+      },
+      {
+        "id": "C",
+        "textMd": "5"
+      },
+      {
+        "id": "D",
+        "textMd": "10"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。用了现期45作分母。",
+      "B": "错误。误取40为基期。",
+      "C": "错误。把绝对减少量当百分率。",
+      "D": "正确。减少5千人次，以2月50为基期，下降率5/50=10%。若按3月作分母会得到11.11%，方向和基数都需明确。"
+    },
+    "explanationMd": "**答案：D。**\n\n减少5千人次，以2月50为基期，下降率5/50=10%。若按3月作分母会得到11.11%，方向和基数都需明确。\n\n**快速方法：**环比总用紧邻的上一期间作基期。\n\n**结果检查：**正确。减少5千人次，以2月50为基期，下降率5/50=10%。若按3月作分母会得到11.11%，方向和基数都需明确。 错误。用了现期45作分母。",
+    "commonMistakes": [
+      "用了现期45作分母。",
+      "误取40为基期。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "环比下降"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "环比下降",
+      "materialId": "visits"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-012",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "三个月移动平均",
+    "promptMd": "**材料三：服务站月度访问**\n\n单位：千人次；同一人多次访问分别计次，不能推导独立用户数。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-visits.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 月份 | 访问量 |\n|---|---|\n| 1月 | 40 |\n| 2月 | 50 |\n| 3月 | 45 |\n| 4月 | 60 |\n| 5月 | 55 |\n| 6月 | 70 |\n\n4—6月的月均访问量是多少千人次？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "61.67"
+      },
+      {
+        "id": "B",
+        "textMd": "60"
+      },
+      {
+        "id": "C",
+        "textMd": "55"
+      },
+      {
+        "id": "D",
+        "textMd": "65"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。三个月合计185，平均185/3≈61.67千人次。这里只取4、5、6月，不应混入3月45或用半年总量。",
+      "B": "错误。只取4月值或过早取整。",
+      "C": "错误。错取了3—5月。",
+      "D": "错误。漏掉5月的低值。"
+    },
+    "explanationMd": "**答案：A。**\n\n三个月合计185，平均185/3≈61.67千人次。这里只取4、5、6月，不应混入3月45或用半年总量。\n\n**快速方法：**先圈出窗口，再合计；只在最后一步按精度取舍。\n\n**结果检查：**正确。三个月合计185，平均185/3≈61.67千人次。这里只取4、5、6月，不应混入3月45或用半年总量。 错误。只取4月值或过早取整。",
+    "commonMistakes": [
+      "只取4月值或过早取整。",
+      "错取了3—5月。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "移动平均"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "移动平均",
+      "materialId": "visits"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-013",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "半年月度访问量中位数",
+    "promptMd": "**材料三：服务站月度访问**\n\n单位：千人次；同一人多次访问分别计次，不能推导独立用户数。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-visits.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 月份 | 访问量 |\n|---|---|\n| 1月 | 40 |\n| 2月 | 50 |\n| 3月 | 45 |\n| 4月 | 60 |\n| 5月 | 55 |\n| 6月 | 70 |\n\n六个月访问量的中位数是多少千人次？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "50"
+      },
+      {
+        "id": "B",
+        "textMd": "52.5"
+      },
+      {
+        "id": "C",
+        "textMd": "53.33"
+      },
+      {
+        "id": "D",
+        "textMd": "55"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。只取另一中间数。",
+      "B": "正确。排序为40、45、50、55、60、70。偶数个数据的中位数是中间第3和第4项平均，(50+55)/2=52.5，不能取原表中间两个月。",
+      "C": "错误。这是总和320/6的平均数。",
+      "D": "错误。只取中间两数之一。"
+    },
+    "explanationMd": "**答案：B。**\n\n排序为40、45、50、55、60、70。偶数个数据的中位数是中间第3和第4项平均，(50+55)/2=52.5，不能取原表中间两个月。\n\n**快速方法：**中位数先排序，与原时间先后无关。",
+    "commonMistakes": [
+      "这是总和320/6的平均数。",
+      "只取中间两数之一。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "中位数"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "中位数",
+      "materialId": "visits"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-014",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "后两月占半年比例",
+    "promptMd": "**材料三：服务站月度访问**\n\n单位：千人次；同一人多次访问分别计次，不能推导独立用户数。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-visits.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 月份 | 访问量 |\n|---|---|\n| 1月 | 40 |\n| 2月 | 50 |\n| 3月 | 45 |\n| 4月 | 60 |\n| 5月 | 55 |\n| 6月 | 70 |\n\n5—6月合计访问量占半年总访问量多少百分比？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "40"
+      },
+      {
+        "id": "B",
+        "textMd": "43.75"
+      },
+      {
+        "id": "C",
+        "textMd": "39.06"
+      },
+      {
+        "id": "D",
+        "textMd": "38.46"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。过度取整而非按选项精度。",
+      "B": "错误。多计了部分月份。",
+      "C": "正确。后两月125，半年320，比例125/320≈39.06%。按月份数量直接取2/6会忽略各月访问量不同。",
+      "D": "错误。把半年总数误算为325。"
+    },
+    "explanationMd": "**答案：C。**\n\n后两月125，半年320，比例125/320≈39.06%。按月份数量直接取2/6会忽略各月访问量不同。\n\n**快速方法：**先分子125、分母320，估在40%以下再精算。\n\n**结果检查：**正确。后两月125，半年320，比例125/320≈39.06%。按月份数量直接取2/6会忽略各月访问量不同。 错误。把半年总数误算为325。",
+    "commonMistakes": [
+      "把半年总数误算为325。",
+      "过度取整而非按选项精度。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "期间比重"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "期间比重",
+      "materialId": "visits"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-015",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "环比增长出现几次",
+    "promptMd": "**材料三：服务站月度访问**\n\n单位：千人次；同一人多次访问分别计次，不能推导独立用户数。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-visits.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 月份 | 访问量 |\n|---|---|\n| 1月 | 40 |\n| 2月 | 50 |\n| 3月 | 45 |\n| 4月 | 60 |\n| 5月 | 55 |\n| 6月 | 70 |\n\n从2月至6月，共有几个月访问量高于紧邻上月？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "2"
+      },
+      {
+        "id": "B",
+        "textMd": "4"
+      },
+      {
+        "id": "C",
+        "textMd": "5"
+      },
+      {
+        "id": "D",
+        "textMd": "3"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。漏掉一次增长。",
+      "B": "错误。把一个下降月误计。",
+      "C": "错误。只数了比较次数。",
+      "D": "正确。增长发生在2月(50>40)、4月(60>45)、6月(70>55)，共3次。1月没有给出上月数据，不应算入。"
+    },
+    "explanationMd": "**答案：D。**\n\n增长发生在2月(50>40)、4月(60>45)、6月(70>55)，共3次。1月没有给出上月数据，不应算入。\n\n**快速方法：**沿折线数上升段，而非高于首月的点。\n\n**结果检查：**正确。增长发生在2月(50>40)、4月(60>45)、6月(70>55)，共3次。1月没有给出上月数据，不应算入。 错误。漏掉一次增长。",
+    "commonMistakes": [
+      "漏掉一次增长。",
+      "把一个下降月误计。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "增减次数"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "增减次数",
+      "materialId": "visits"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-016",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "测评通过后进入面试的比例",
+    "promptMd": "**材料四：招聘流程统计**\n\n每个地区均按同一批候选人追踪，后阶段人数是前阶段子集。数据自拟，不属于任何公司。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-funnel.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 地区 | 报名 | 通过测评 | 进入面试 | 获录用 |\n|---|---|---|---|---|\n| 甲区 | 400 | 240 | 120 | 30 |\n| 乙区 | 300 | 210 | 105 | 35 |\n\n两区合并，通过测评者进入面试的比例是多少百分比？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "50"
+      },
+      {
+        "id": "B",
+        "textMd": "32.14"
+      },
+      {
+        "id": "C",
+        "textMd": "64.29"
+      },
+      {
+        "id": "D",
+        "textMd": "25"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。合并面试225，通过测评450，转化率225/450=50%。分母不是报名700，也不是录用65。",
+      "B": "错误。用了报名总数作分母。",
+      "C": "错误。算的是测评通过率。",
+      "D": "错误。只算甲区面试到录用。"
+    },
+    "explanationMd": "**答案：A。**\n\n合并面试225，通过测评450，转化率225/450=50%。分母不是报名700，也不是录用65。\n\n**快速方法：**先把流程的起点阶段和终点阶段圈出来。\n\n**结果检查：**正确。合并面试225，通过测评450，转化率225/450=50%。分母不是报名700，也不是录用65。 错误。用了报名总数作分母。",
+    "commonMistakes": [
+      "用了报名总数作分母。",
+      "算的是测评通过率。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "分段转化"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "分段转化",
+      "materialId": "funnel"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-017",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "哪一步流失人数最多",
+    "promptMd": "**材料四：招聘流程统计**\n\n每个地区均按同一批候选人追踪，后阶段人数是前阶段子集。数据自拟，不属于任何公司。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-funnel.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 地区 | 报名 | 通过测评 | 进入面试 | 获录用 |\n|---|---|---|---|---|\n| 甲区 | 400 | 240 | 120 | 30 |\n| 乙区 | 300 | 210 | 105 | 35 |\n\n甲区从报名到录用的三个阶段中，最大的一次流失人数是多少？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "370"
+      },
+      {
+        "id": "B",
+        "textMd": "160"
+      },
+      {
+        "id": "C",
+        "textMd": "120"
+      },
+      {
+        "id": "D",
+        "textMd": "90"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。把全流程损失当单阶段。",
+      "B": "正确。甲区三段流失分别为400−240=160、240−120=120、120−30=90，最大160。370是全过程流失，不是单阶段。",
+      "C": "错误。这是第二段流失。",
+      "D": "错误。这是第三段流失。"
+    },
+    "explanationMd": "**答案：B。**\n\n甲区三段流失分别为400−240=160、240−120=120、120−30=90，最大160。370是全过程流失，不是单阶段。\n\n**快速方法：**逐段相减后比较，不能直接首尾相减。",
+    "commonMistakes": [
+      "这是第二段流失。",
+      "这是第三段流失。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "阶段流失"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "阶段流失",
+      "materialId": "funnel"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-018",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "录用效率的相对倍数",
+    "promptMd": "**材料四：招聘流程统计**\n\n每个地区均按同一批候选人追踪，后阶段人数是前阶段子集。数据自拟，不属于任何公司。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-funnel.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 地区 | 报名 | 通过测评 | 进入面试 | 获录用 |\n|---|---|---|---|---|\n| 甲区 | 400 | 240 | 120 | 30 |\n| 乙区 | 300 | 210 | 105 | 35 |\n\n乙区报名到录用的转化率是甲区的多少倍？保留两位小数。 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "1.33"
+      },
+      {
+        "id": "B",
+        "textMd": "0.86"
+      },
+      {
+        "id": "C",
+        "textMd": "1.56"
+      },
+      {
+        "id": "D",
+        "textMd": "1.17"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。只比较报名人数反比。",
+      "B": "错误。将比较方向倒置。",
+      "C": "正确。乙区35/300，甲区30/400，比值(35×400)/(300×30)=14/9≈1.56。直接比较录用35和30没有校正报名规模。",
+      "D": "错误。只比较录用人数比。"
+    },
+    "explanationMd": "**答案：C。**\n\n乙区35/300，甲区30/400，比值(35×400)/(300×30)=14/9≈1.56。直接比较录用35和30没有校正报名规模。\n\n**快速方法：**两个比例相除，用交叉乘积减少小数。",
+    "commonMistakes": [
+      "只比较录用人数比。",
+      "只比较报名人数反比。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "净录用比较"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "净录用比较",
+      "materialId": "funnel"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-019",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "面试者中的地区构成",
+    "promptMd": "**材料四：招聘流程统计**\n\n每个地区均按同一批候选人追踪，后阶段人数是前阶段子集。数据自拟，不属于任何公司。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-funnel.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 地区 | 报名 | 通过测评 | 进入面试 | 获录用 |\n|---|---|---|---|---|\n| 甲区 | 400 | 240 | 120 | 30 |\n| 乙区 | 300 | 210 | 105 | 35 |\n\n从两区全部进入面试者中随机选1人，来自乙区的概率是多少百分比？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "50"
+      },
+      {
+        "id": "B",
+        "textMd": "53.33"
+      },
+      {
+        "id": "C",
+        "textMd": "30"
+      },
+      {
+        "id": "D",
+        "textMd": "46.67"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。用了乙区的阶段转化率。",
+      "B": "错误。算成了甲区占比。",
+      "C": "错误。用了报名等错误总体。",
+      "D": "正确。抽样范围是面试者225人，乙区105人，概率105/225≈46.67%。这与乙区自身从测评到面试的50%不是一个分母。"
+    },
+    "explanationMd": "**答案：D。**\n\n抽样范围是面试者225人，乙区105人，概率105/225≈46.67%。这与乙区自身从测评到面试的50%不是一个分母。\n\n**快速方法：**先确定抽样总体，再数目标成员。\n\n**结果检查：**正确。抽样范围是面试者225人，乙区105人，概率105/225≈46.67%。这与乙区自身从测评到面试的50%不是一个分母。 错误。用了乙区的阶段转化率。",
+    "commonMistakes": [
+      "用了乙区的阶段转化率。",
+      "算成了甲区占比。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "联合条件概率"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "联合条件概率",
+      "materialId": "funnel"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-020",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "补录目标的反算",
+    "promptMd": "**材料四：招聘流程统计**\n\n每个地区均按同一批候选人追踪，后阶段人数是前阶段子集。数据自拟，不属于任何公司。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-funnel.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 地区 | 报名 | 通过测评 | 进入面试 | 获录用 |\n|---|---|---|---|---|\n| 甲区 | 400 | 240 | 120 | 30 |\n| 乙区 | 300 | 210 | 105 | 35 |\n\n保持甲区面试人数120不变，若希望面试到录用率达到乙区相同水平，甲区需再录用多少人？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "10"
+      },
+      {
+        "id": "B",
+        "textMd": "5"
+      },
+      {
+        "id": "C",
+        "textMd": "15"
+      },
+      {
+        "id": "D",
+        "textMd": "40"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。乙区录用/面试=35/105=1/3，甲区目标录用120/3=40，已有30，需再10人。40是目标总量，题目问新增量。",
+      "B": "错误。只补人数差35−30。",
+      "C": "错误。错误套用报名转化率。",
+      "D": "错误。给出目标总量而非新增。"
+    },
+    "explanationMd": "**答案：A。**\n\n乙区录用/面试=35/105=1/3，甲区目标录用120/3=40，已有30，需再10人。40是目标总量，题目问新增量。\n\n**快速方法：**把另一地区的比率先约成1/3，再乘本区人数。",
+    "commonMistakes": [
+      "只补人数差35−30。",
+      "错误套用报名转化率。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "增量达标"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "增量达标",
+      "materialId": "funnel"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-021",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "研发扇区的圆心角",
+    "promptMd": "**材料五：年度预算结构**\n\n预算总额800万元，A研发、B运营、C市场、D其他，比例合计100%。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-budget.svg)\n\n| 项目 | 比例 |\n|---|---|\n| A研发 | 40% |\n| B运营 | 25% |\n| C市场 | 20% |\n| D其他 | 15% |\n\n预算饼图中A研发扇区圆心角是多少度？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "160"
+      },
+      {
+        "id": "B",
+        "textMd": "144"
+      },
+      {
+        "id": "C",
+        "textMd": "40"
+      },
+      {
+        "id": "D",
+        "textMd": "120"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。错误将总圆按400度算。",
+      "B": "正确。完整圆360°，研发占40%，对应360×0.4=144°。百分数本身不是角度，研发也不恰好占三分之一。",
+      "C": "错误。把百分数当角度。",
+      "D": "错误。按三分之一估算但未核实。"
+    },
+    "explanationMd": "**答案：B。**\n\n完整圆360°，研发占40%，对应360×0.4=144°。百分数本身不是角度，研发也不恰好占三分之一。\n\n**快速方法：**10%对应36°，40%是4份36°。\n\n**结果检查：**正确。完整圆360°，研发占40%，对应360×0.4=144°。百分数本身不是角度，研发也不恰好占三分之一。 错误。把百分数当角度。",
+    "commonMistakes": [
+      "把百分数当角度。",
+      "按三分之一估算但未核实。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "饼图角度"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "饼图角度",
+      "materialId": "budget"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-022",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "研发与运营合计预算",
+    "promptMd": "**材料五：年度预算结构**\n\n预算总额800万元，A研发、B运营、C市场、D其他，比例合计100%。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-budget.svg)\n\n| 项目 | 比例 |\n|---|---|\n| A研发 | 40% |\n| B运营 | 25% |\n| C市场 | 20% |\n| D其他 | 15% |\n\nA研发与B运营预算合计多少万元？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "480"
+      },
+      {
+        "id": "B",
+        "textMd": "650"
+      },
+      {
+        "id": "C",
+        "textMd": "520"
+      },
+      {
+        "id": "D",
+        "textMd": "320"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。用了错误合计60%。",
+      "B": "错误。把比例与金额混用。",
+      "C": "正确。两项比例40%+25%=65%，总预算800，合计800×65%=520万元。比例先加再乘，不能把65直接当万元。",
+      "D": "错误。只算研发。"
+    },
+    "explanationMd": "**答案：C。**\n\n两项比例40%+25%=65%，总预算800，合计800×65%=520万元。比例先加再乘，不能把65直接当万元。\n\n**快速方法：**先算总额的50%=400，再加15%=120。",
+    "commonMistakes": [
+      "只算研发。",
+      "用了错误合计60%。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "部分合计"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "部分合计",
+      "materialId": "budget"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-023",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "市场预算增加后的总盘子",
+    "promptMd": "**材料五：年度预算结构**\n\n预算总额800万元，A研发、B运营、C市场、D其他，比例合计100%。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-budget.svg)\n\n| 项目 | 比例 |\n|---|---|\n| A研发 | 40% |\n| B运营 | 25% |\n| C市场 | 20% |\n| D其他 | 15% |\n\n仅将C市场预算增加25%，其他金额不变。新总预算是多少万元？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "1000"
+      },
+      {
+        "id": "B",
+        "textMd": "825"
+      },
+      {
+        "id": "C",
+        "textMd": "960"
+      },
+      {
+        "id": "D",
+        "textMd": "840"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。把全部预算都上调25%。",
+      "B": "错误。把25当作增加的万元数。",
+      "C": "错误。将市场原预算直接再加一次。",
+      "D": "正确。市场原160万元，增加25%即40万元，其他不变，新总840。不是总预算整体增加25%。"
+    },
+    "explanationMd": "**答案：D。**\n\n市场原160万元，增加25%即40万元，其他不变，新总840。不是总预算整体增加25%。\n\n**快速方法：**部分增幅对整体的影响=原比重×部分增幅=5%。\n\n**结果检查：**正确。市场原160万元，增加25%即40万元，其他不变，新总840。不是总预算整体增加25%。 错误。把全部预算都上调25%。",
+    "commonMistakes": [
+      "把全部预算都上调25%。",
+      "把25当作增加的万元数。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "部分相对增量"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "部分相对增量",
+      "materialId": "budget"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-024",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "市场调整后的比重",
+    "promptMd": "**材料五：年度预算结构**\n\n预算总额800万元，A研发、B运营、C市场、D其他，比例合计100%。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-budget.svg)\n\n| 项目 | 比例 |\n|---|---|\n| A研发 | 40% |\n| B运营 | 25% |\n| C市场 | 20% |\n| D其他 | 15% |\n\n按上一题独立条件：C市场原占20%，该项金额增25%，其他不变。新市场占比是多少百分比？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "23.81"
+      },
+      {
+        "id": "B",
+        "textMd": "25"
+      },
+      {
+        "id": "C",
+        "textMd": "20"
+      },
+      {
+        "id": "D",
+        "textMd": "24"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。市场从160增到200，总预算从800增到840，新比重200/840≈23.81%。分子与分母都变化，不能只把20%乘1.25。",
+      "B": "错误。只变分子，没更新总额。",
+      "C": "错误。忽略市场增长。",
+      "D": "错误。过早四舍五入。"
+    },
+    "explanationMd": "**答案：A。**\n\n市场从160增到200，总预算从800增到840，新比重200/840≈23.81%。分子与分母都变化，不能只把20%乘1.25。\n\n**快速方法：**新比重=20%×1.25/(1+20%×25%)。",
+    "commonMistakes": [
+      "只变分子，没更新总额。",
+      "忽略市场增长。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "调整后占比"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "调整后占比",
+      "materialId": "budget"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-025",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "非研发预算与研发之比",
+    "promptMd": "**材料五：年度预算结构**\n\n预算总额800万元，A研发、B运营、C市场、D其他，比例合计100%。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-budget.svg)\n\n| 项目 | 比例 |\n|---|---|\n| A研发 | 40% |\n| B运营 | 25% |\n| C市场 | 20% |\n| D其他 | 15% |\n\n非研发预算是研发预算的多少倍？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "0.6"
+      },
+      {
+        "id": "B",
+        "textMd": "1.5"
+      },
+      {
+        "id": "C",
+        "textMd": "0.67"
+      },
+      {
+        "id": "D",
+        "textMd": "2.5"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。给的是非研发占总预算比例。",
+      "B": "正确。非研发占60%，研发占40%，比值60/40=1.5。总额800可约去，不需要先算各项金额。",
+      "C": "错误。比较方向反了。",
+      "D": "错误。把全部预算放在分子。"
+    },
+    "explanationMd": "**答案：B。**\n\n非研发占60%，研发占40%，比值60/40=1.5。总额800可约去，不需要先算各项金额。\n\n**快速方法：**同总体的部分作比，直接用比例相除。\n\n**结果检查：**正确。非研发占60%，研发占40%，比值60/40=1.5。总额800可约去，不需要先算各项金额。 错误。比较方向反了。",
+    "commonMistakes": [
+      "比较方向反了。",
+      "把全部预算放在分子。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "结构比值"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "结构比值",
+      "materialId": "budget"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-026",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "三个季度整体产能利用率",
+    "promptMd": "**材料六：产能与交付**\n\n数量单位均为千件；单价为元/件；本表仅算交付量乘单价，不计税费。数据自拟。\n\n| 季度 | 产能 | 实际产出 | 交付 | 单价 |\n|---|---|---|---|---|\n| Q1 | 100 | 80 | 70 | 20 |\n| Q2 | 120 | 108 | 100 | 18 |\n| Q3 | 150 | 120 | 110 | 25 |\n\n三季整体产能利用率按总产出÷总产能定义，是多少百分比？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "80"
+      },
+      {
+        "id": "B",
+        "textMd": "90"
+      },
+      {
+        "id": "C",
+        "textMd": "83.24"
+      },
+      {
+        "id": "D",
+        "textMd": "83.33"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。只采用Q1或Q3。",
+      "B": "错误。只采用Q2。",
+      "C": "正确。总产出308千件、总产能370千件，利用率308/370≈83.24%。需合并总量，不能直接平均各季80%、90%、80%。",
+      "D": "错误。平均了三个季度的比率。"
+    },
+    "explanationMd": "**答案：C。**\n\n总产出308千件、总产能370千件，利用率308/370≈83.24%。需合并总量，不能直接平均各季80%、90%、80%。\n\n**快速方法：**用总量相除；分母不同的比例不能直接平均。",
+    "commonMistakes": [
+      "平均了三个季度的比率。",
+      "只采用Q1或Q3。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "产能利用率"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "产能利用率",
+      "materialId": "capacity"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-027",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "Q2交付对应金额",
+    "promptMd": "**材料六：产能与交付**\n\n数量单位均为千件；单价为元/件；本表仅算交付量乘单价，不计税费。数据自拟。\n\n| 季度 | 产能 | 实际产出 | 交付 | 单价 |\n|---|---|---|---|---|\n| Q1 | 100 | 80 | 70 | 20 |\n| Q2 | 120 | 108 | 100 | 18 |\n| Q3 | 150 | 120 | 110 | 25 |\n\nQ2交付对应金额是多少万元？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "1800"
+      },
+      {
+        "id": "B",
+        "textMd": "18"
+      },
+      {
+        "id": "C",
+        "textMd": "194.4"
+      },
+      {
+        "id": "D",
+        "textMd": "180"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。漏除了万元换算的一位。",
+      "B": "错误。多除一位。",
+      "C": "错误。使用产出108而非交付100。",
+      "D": "正确。100千件=100000件，乘18元/件得1800000元，即180万元。千件和万元同时出现时应明确1000与10000的换算。"
+    },
+    "explanationMd": "**答案：D。**\n\n100千件=100000件，乘18元/件得1800000元，即180万元。千件和万元同时出现时应明确1000与10000的换算。\n\n**快速方法：**“千件×元/件”转万元，乘积再除10。",
+    "commonMistakes": [
+      "漏除了万元换算的一位。",
+      "多除一位。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "单价单位转换"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "单价单位转换",
+      "materialId": "capacity"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-028",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "Q1到Q2新增未交付量",
+    "promptMd": "**材料六：产能与交付**\n\n数量单位均为千件；单价为元/件；本表仅算交付量乘单价，不计税费。数据自拟。\n\n| 季度 | 产能 | 实际产出 | 交付 | 单价 |\n|---|---|---|---|---|\n| Q1 | 100 | 80 | 70 | 20 |\n| Q2 | 120 | 108 | 100 | 18 |\n| Q3 | 150 | 120 | 110 | 25 |\n\n假设期初没有积压，产出中未交付部分结转，Q1与Q2末累计未交付多少千件？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "18"
+      },
+      {
+        "id": "B",
+        "textMd": "8"
+      },
+      {
+        "id": "C",
+        "textMd": "10"
+      },
+      {
+        "id": "D",
+        "textMd": "28"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。Q1剩80−70=10，Q2新增108−100=8，累计18千件。累计库存不能只看本季新增，也不能将交付量误当生产量。",
+      "B": "错误。只算Q2新增。",
+      "C": "错误。只算Q1新增。",
+      "D": "错误。重复计入Q1库存。"
+    },
+    "explanationMd": "**答案：A。**\n\nQ1剩80−70=10，Q2新增108−100=8，累计18千件。累计库存不能只看本季新增，也不能将交付量误当生产量。\n\n**快速方法：**库存守恒：期初+产出−交付，逐期滚动。",
+    "commonMistakes": [
+      "只算Q2新增。",
+      "只算Q1新增。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "积压变化"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "积压变化",
+      "materialId": "capacity"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-029",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "Q3金额比Q2多多少",
+    "promptMd": "**材料六：产能与交付**\n\n数量单位均为千件；单价为元/件；本表仅算交付量乘单价，不计税费。数据自拟。\n\n| 季度 | 产能 | 实际产出 | 交付 | 单价 |\n|---|---|---|---|---|\n| Q1 | 100 | 80 | 70 | 20 |\n| Q2 | 120 | 108 | 100 | 18 |\n| Q3 | 150 | 120 | 110 | 25 |\n\nQ3交付金额比Q2增加多少万元？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "110"
+      },
+      {
+        "id": "B",
+        "textMd": "95"
+      },
+      {
+        "id": "C",
+        "textMd": "75"
+      },
+      {
+        "id": "D",
+        "textMd": "85"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。把交付数量本身当金额。",
+      "B": "正确。Q3金额110×25/10=275万元，Q2为180万元，增加95万元。数量和单价都变，不能只把数量增加10乘同一个旧价。",
+      "C": "错误。漏算一部分单价变化。",
+      "D": "错误。用了Q3产出或舍入错误。"
+    },
+    "explanationMd": "**答案：B。**\n\nQ3金额110×25/10=275万元，Q2为180万元，增加95万元。数量和单价都变，不能只把数量增加10乘同一个旧价。\n\n**快速方法：**先各算金额，再相减；可拆量增和价增核对。",
+    "commonMistakes": [
+      "漏算一部分单价变化。",
+      "用了Q3产出或舍入错误。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "单季金额比较"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "单季金额比较",
+      "materialId": "capacity"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-030",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "Q3达到90%利用率需增产",
+    "promptMd": "**材料六：产能与交付**\n\n数量单位均为千件；单价为元/件；本表仅算交付量乘单价，不计税费。数据自拟。\n\n| 季度 | 产能 | 实际产出 | 交付 | 单价 |\n|---|---|---|---|---|\n| Q1 | 100 | 80 | 70 | 20 |\n| Q2 | 120 | 108 | 100 | 18 |\n| Q3 | 150 | 120 | 110 | 25 |\n\nQ3若产能不变，希望实际产出达到产能的90%，至少需多产多少千件？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "10"
+      },
+      {
+        "id": "B",
+        "textMd": "135"
+      },
+      {
+        "id": "C",
+        "textMd": "15"
+      },
+      {
+        "id": "D",
+        "textMd": "30"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。把90%误解为增加10%。",
+      "B": "错误。报出目标总量。",
+      "C": "正确。目标产出150×90%=135，已有120，差15千件。135是目标量，30是离满产的差额，不是90%目标差额。",
+      "D": "错误。算的是满产还差多少。"
+    },
+    "explanationMd": "**答案：C。**\n\n目标产出150×90%=135，已有120，差15千件。135是目标量，30是离满产的差额，不是90%目标差额。\n\n**快速方法：**先定目标再减现状，题目问增量。\n\n**结果检查：**正确。目标产出150×90%=135，已有120，差15千件。135是目标量，30是离满产的差额，不是90%目标差额。 错误。算的是满产还差多少。",
+    "commonMistakes": [
+      "算的是满产还差多少。",
+      "把90%误解为增加10%。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "欠产目标"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "欠产目标",
+      "materialId": "capacity"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-031",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "哪车间单件能耗最低",
+    "promptMd": "**材料七：能耗和工时**\n\n能耗单位千瓦时，产量单位件，工时单位小时。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-energy.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 车间 | 能耗 | 产量 | 工时 |\n|---|---|---|---|\n| 甲 | 2400 | 1200 | 80 |\n| 乙 | 1800 | 1200 | 60 |\n| 丙 | 2800 | 1400 | 100 |\n\n先算每个车间能耗÷产量，最低值是多少千瓦时/件？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "2"
+      },
+      {
+        "id": "B",
+        "textMd": "1.84"
+      },
+      {
+        "id": "C",
+        "textMd": "15"
+      },
+      {
+        "id": "D",
+        "textMd": "1.5"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。取了甲或丙。",
+      "B": "错误。算的是整体平均约1.84。",
+      "C": "错误。小数点错移一位。",
+      "D": "正确。甲2400/1200=2，乙1800/1200=1.5，丙2800/1400=2。最低为乙1.5。比较总能耗不能替代单件能耗。"
+    },
+    "explanationMd": "**答案：D。**\n\n甲2400/1200=2，乙1800/1200=1.5，丙2800/1400=2。最低为乙1.5。比较总能耗不能替代单件能耗。\n\n**快速方法：**先约去共同的百位，比较24/12、18/12、28/14。",
+    "commonMistakes": [
+      "取了甲或丙。",
+      "算的是整体平均约1.84。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "单位产出能耗"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "单位产出能耗",
+      "materialId": "energy"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-032",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "车间乙的每小时产量",
+    "promptMd": "**材料七：能耗和工时**\n\n能耗单位千瓦时，产量单位件，工时单位小时。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-energy.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 车间 | 能耗 | 产量 | 工时 |\n|---|---|---|---|\n| 甲 | 2400 | 1200 | 80 |\n| 乙 | 1800 | 1200 | 60 |\n| 丙 | 2800 | 1400 | 100 |\n\n乙车间每小时产量是多少件？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "20"
+      },
+      {
+        "id": "B",
+        "textMd": "15"
+      },
+      {
+        "id": "C",
+        "textMd": "30"
+      },
+      {
+        "id": "D",
+        "textMd": "0.05"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。乙产量1200件、工时60小时，效率1200/60=20件/小时。分母是工时，不能用能耗1800，也不能反过来算小时/件。",
+      "B": "错误。取了甲的1200/80。",
+      "C": "错误。混入能耗计算。",
+      "D": "错误。比值倒置。"
+    },
+    "explanationMd": "**答案：A。**\n\n乙产量1200件、工时60小时，效率1200/60=20件/小时。分母是工时，不能用能耗1800，也不能反过来算小时/件。\n\n**快速方法：**检查单位约分后必须是件/小时。\n\n**结果检查：**正确。乙产量1200件、工时60小时，效率1200/60=20件/小时。分母是工时，不能用能耗1800，也不能反过来算小时/件。 错误。取了甲的1200/80。",
+    "commonMistakes": [
+      "取了甲的1200/80。",
+      "混入能耗计算。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "劳动生产率"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "劳动生产率",
+      "materialId": "energy"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-033",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "整体单件能耗",
+    "promptMd": "**材料七：能耗和工时**\n\n能耗单位千瓦时，产量单位件，工时单位小时。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-energy.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 车间 | 能耗 | 产量 | 工时 |\n|---|---|---|---|\n| 甲 | 2400 | 1200 | 80 |\n| 乙 | 1800 | 1200 | 60 |\n| 丙 | 2800 | 1400 | 100 |\n\n三车间总能耗÷总产量是多少千瓦时/件？保留两位小数。 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "1.5"
+      },
+      {
+        "id": "B",
+        "textMd": "1.84"
+      },
+      {
+        "id": "C",
+        "textMd": "1.83"
+      },
+      {
+        "id": "D",
+        "textMd": "2"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。只给出最低车间。",
+      "B": "正确。总能耗7000，总产量3800，平均7000/3800≈1.84。三个单件能耗简单平均为1.83，权重应为各自产量。",
+      "C": "错误。未按产量加权。",
+      "D": "错误。忽略较节能的乙。"
+    },
+    "explanationMd": "**答案：B。**\n\n总能耗7000，总产量3800，平均7000/3800≈1.84。三个单件能耗简单平均为1.83，权重应为各自产量。\n\n**快速方法：**合计分子分母，再相除；大于最小值小于最大值。",
+    "commonMistakes": [
+      "未按产量加权。",
+      "忽略较节能的乙。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "综合单位能耗"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "综合单位能耗",
+      "materialId": "energy"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-034",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "技术改进后的节电量",
+    "promptMd": "**材料七：能耗和工时**\n\n能耗单位千瓦时，产量单位件，工时单位小时。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-energy.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 车间 | 能耗 | 产量 | 工时 |\n|---|---|---|---|\n| 甲 | 2400 | 1200 | 80 |\n| 乙 | 1800 | 1200 | 60 |\n| 丙 | 2800 | 1400 | 100 |\n\n只把甲车间单件能耗降到乙车间水平，甲产量保持1200件，可节约多少千瓦时？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "800"
+      },
+      {
+        "id": "B",
+        "textMd": "1800"
+      },
+      {
+        "id": "C",
+        "textMd": "600"
+      },
+      {
+        "id": "D",
+        "textMd": "300"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。用错单位能耗差。",
+      "B": "错误。给出改进后总能耗。",
+      "C": "正确。目标能耗1200×1.5=1800，原2400，节约600。比较的是相同产量下的能耗差，而非不同工时造成的差。",
+      "D": "错误。少计一半差额。"
+    },
+    "explanationMd": "**答案：C。**\n\n目标能耗1200×1.5=1800，原2400，节约600。比较的是相同产量下的能耗差，而非不同工时造成的差。\n\n**快速方法：**单件省0.5，乘1200件即可。\n\n**结果检查：**正确。目标能耗1200×1.5=1800，原2400，节约600。比较的是相同产量下的能耗差，而非不同工时造成的差。 错误。少计一半差额。",
+    "commonMistakes": [
+      "少计一半差额。",
+      "用错单位能耗差。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "定额节省"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "定额节省",
+      "materialId": "energy"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-035",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "同时满足两个效率门槛",
+    "promptMd": "**材料七：能耗和工时**\n\n能耗单位千瓦时，产量单位件，工时单位小时。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-energy.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 车间 | 能耗 | 产量 | 工时 |\n|---|---|---|---|\n| 甲 | 2400 | 1200 | 80 |\n| 乙 | 1800 | 1200 | 60 |\n| 丙 | 2800 | 1400 | 100 |\n\n要求单件能耗≤2且每小时产量≥15，三车间中有几个同时达标？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "1"
+      },
+      {
+        "id": "B",
+        "textMd": "3"
+      },
+      {
+        "id": "C",
+        "textMd": "0"
+      },
+      {
+        "id": "D",
+        "textMd": "2"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。将等于15误判不合格。",
+      "B": "错误。忽略丙的工时效率条件。",
+      "C": "错误。把两个条件错误理解为都必须严格超越。",
+      "D": "正确。甲单件2、效率15，达标；乙1.5、20，达标；丙2、14，效率不足。等于门槛也合格，所以共2个。"
+    },
+    "explanationMd": "**答案：D。**\n\n甲单件2、效率15，达标；乙1.5、20，达标；丙2、14，效率不足。等于门槛也合格，所以共2个。\n\n**快速方法：**两列分别标记合格，再取交集。\n\n**结果检查：**正确。甲单件2、效率15，达标；乙1.5、20，达标；丙2、14，效率不足。等于门槛也合格，所以共2个。 错误。将等于15误判不合格。",
+    "commonMistakes": [
+      "将等于15误判不合格。",
+      "忽略丙的工时效率条件。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "双约束比较"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "双约束比较",
+      "materialId": "energy"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-036",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "线上Q2平均每单金额",
+    "promptMd": "**材料八：两渠道业务**\n\n订单单位单、成交额单位万元。成交订单属于访问形成的订单；本题不推断用户重复情况。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-online.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 季度 | 线上订单 | 线下订单 | 线上成交额 | 线下成交额 |\n|---|---|---|---|---|\n| Q1 | 200 | 100 | 40 | 30 |\n| Q2 | 300 | 120 | 54 | 42 |\n| Q3 | 250 | 150 | 50 | 45 |\n\nQ2线上平均每单成交额是多少元？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "1800"
+      },
+      {
+        "id": "B",
+        "textMd": "180"
+      },
+      {
+        "id": "C",
+        "textMd": "2000"
+      },
+      {
+        "id": "D",
+        "textMd": "3500"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。54万元=540000元，除300单得1800元/单。成交额单位必须先转成元，再除订单数，不能把万元直接当元。",
+      "B": "错误。单位换算少了10倍。",
+      "C": "错误。套用了Q1客单价。",
+      "D": "错误。套用了线下Q2客单价。"
+    },
+    "explanationMd": "**答案：A。**\n\n54万元=540000元，除300单得1800元/单。成交额单位必须先转成元，再除订单数，不能把万元直接当元。\n\n**快速方法：**万元除单数后乘10000，先约54/3再乘100。",
+    "commonMistakes": [
+      "单位换算少了10倍。",
+      "套用了Q1客单价。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "平均客单价"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "平均客单价",
+      "materialId": "online"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-037",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "线上订单比重变化",
+    "promptMd": "**材料八：两渠道业务**\n\n订单单位单、成交额单位万元。成交订单属于访问形成的订单；本题不推断用户重复情况。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-online.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 季度 | 线上订单 | 线下订单 | 线上成交额 | 线下成交额 |\n|---|---|---|---|---|\n| Q1 | 200 | 100 | 40 | 30 |\n| Q2 | 300 | 120 | 54 | 42 |\n| Q3 | 250 | 150 | 50 | 45 |\n\nQ2线上订单占全部订单的比重，相比Q1提高多少个百分点？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "10"
+      },
+      {
+        "id": "B",
+        "textMd": "4.76"
+      },
+      {
+        "id": "C",
+        "textMd": "7.14"
+      },
+      {
+        "id": "D",
+        "textMd": "5"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。只比较订单增加量。",
+      "B": "正确。Q1线上占200/300=2/3，Q2占300/420=5/7，差5/7−2/3=1/21≈4.76个百分点。相对变化率与百分点差不同。",
+      "C": "错误。算了相对比重增长率。",
+      "D": "错误。提前把两个比率取整。"
+    },
+    "explanationMd": "**答案：B。**\n\nQ1线上占200/300=2/3，Q2占300/420=5/7，差5/7−2/3=1/21≈4.76个百分点。相对变化率与百分点差不同。\n\n**快速方法：**分数通分1/21，最后再转百分比。",
+    "commonMistakes": [
+      "算了相对比重增长率。",
+      "提前把两个比率取整。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "渠道占比迁移"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "渠道占比迁移",
+      "materialId": "online"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-038",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "Q3两渠道合计成交额",
+    "promptMd": "**材料八：两渠道业务**\n\n订单单位单、成交额单位万元。成交订单属于访问形成的订单；本题不推断用户重复情况。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-online.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 季度 | 线上订单 | 线下订单 | 线上成交额 | 线下成交额 |\n|---|---|---|---|---|\n| Q1 | 200 | 100 | 40 | 30 |\n| Q2 | 300 | 120 | 54 | 42 |\n| Q3 | 250 | 150 | 50 | 45 |\n\nQ3线上与线下合计成交额是多少万元？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "90"
+      },
+      {
+        "id": "B",
+        "textMd": "144"
+      },
+      {
+        "id": "C",
+        "textMd": "95"
+      },
+      {
+        "id": "D",
+        "textMd": "400"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。误取其他季度。",
+      "B": "错误。把线上三季合计当Q3合计。",
+      "C": "正确。Q3线上50、线下45，单位均万元，合计95。订单250+150=400是另一指标，不能把不同单位相加。",
+      "D": "错误。把订单合计当成交额。"
+    },
+    "explanationMd": "**答案：C。**\n\nQ3线上50、线下45，单位均万元，合计95。订单250+150=400是另一指标，不能把不同单位相加。\n\n**快速方法：**先看表头指标和单位，再找同一行同量纲相加。\n\n**结果检查：**正确。Q3线上50、线下45，单位均万元，合计95。订单250+150=400是另一指标，不能把不同单位相加。 错误。把订单合计当成交额。",
+    "commonMistakes": [
+      "把订单合计当成交额。",
+      "误取其他季度。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "跨材料同量纲"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "跨材料同量纲",
+      "materialId": "online"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-039",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "哪渠道成交额逐季增长",
+    "promptMd": "**材料八：两渠道业务**\n\n订单单位单、成交额单位万元。成交订单属于访问形成的订单；本题不推断用户重复情况。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-online.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 季度 | 线上订单 | 线下订单 | 线上成交额 | 线下成交额 |\n|---|---|---|---|---|\n| Q1 | 200 | 100 | 40 | 30 |\n| Q2 | 300 | 120 | 54 | 42 |\n| Q3 | 250 | 150 | 50 | 45 |\n\n比较Q1→Q2→Q3，只有线下成交额逐季增长。其两次增长量合计多少万元？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "12"
+      },
+      {
+        "id": "B",
+        "textMd": "3"
+      },
+      {
+        "id": "C",
+        "textMd": "21"
+      },
+      {
+        "id": "D",
+        "textMd": "15"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。只计第一次。",
+      "B": "错误。只计第二次。",
+      "C": "错误。错误累加了线上某段。",
+      "D": "正确。线下30→42→45，两次增长12和3，合计15。线上40→54→50并非逐季增长，后段下跌。题目先筛趋势，再计算所选序列。"
+    },
+    "explanationMd": "**答案：D。**\n\n线下30→42→45，两次增长12和3，合计15。线上40→54→50并非逐季增长，后段下跌。题目先筛趋势，再计算所选序列。\n\n**快速方法：**逐季增长要求每一段都上升，最后可用首尾差45−30复核。",
+    "commonMistakes": [
+      "只计第一次。",
+      "只计第二次。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "季度趋势比较"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "季度趋势比较",
+      "materialId": "online"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-DATA-040",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "data-analysis",
+    "type": "single_choice",
+    "title": "三季线上平均每单",
+    "promptMd": "**材料八：两渠道业务**\n\n订单单位单、成交额单位万元。成交订单属于访问形成的订单；本题不推断用户重复情况。数据自拟。\n\n\n\n![材料数据图；请结合下表读取](/diagrams/aptitude/data-online.svg)\n\n图中横轴1、2、3等依次对应下表从上到下的各行；颜色图例对应指标。\n\n| 季度 | 线上订单 | 线下订单 | 线上成交额 | 线下成交额 |\n|---|---|---|---|---|\n| Q1 | 200 | 100 | 40 | 30 |\n| Q2 | 300 | 120 | 54 | 42 |\n| Q3 | 250 | 150 | 50 | 45 |\n\n三个季度线上合计成交额÷合计订单，约为多少元/单？ 按题目所问单位选择；涉及小数时按选项精度四舍五入。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "1920"
+      },
+      {
+        "id": "B",
+        "textMd": "1933.33"
+      },
+      {
+        "id": "C",
+        "textMd": "1800"
+      },
+      {
+        "id": "D",
+        "textMd": "2000"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。总金额144万元、订单750单，平均1440000/750=1920元/单。三季客单价2000、1800、2000不能直接平均，因为订单权重不同。",
+      "B": "错误。直接平均季度客单价。",
+      "C": "错误。只采用Q2。",
+      "D": "错误。忽略Q2较低客单价且订单较多。"
+    },
+    "explanationMd": "**答案：A。**\n\n总金额144万元、订单750单，平均1440000/750=1920元/单。三季客单价2000、1800、2000不能直接平均，因为订单权重不同。\n\n**快速方法：**先汇总金额与订单，或按订单数加权。",
+    "commonMistakes": [
+      "直接平均季度客单价。",
+      "只采用Q2。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "资料分析",
+      "跨季度加权均价"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "data",
+      "skill": "跨季度加权均价",
+      "materialId": "online"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持资料分析题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  }
+]

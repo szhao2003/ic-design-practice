@@ -10,7 +10,7 @@ const get = (id: string) => batch.find(q => q.id === `ADAPTED-DVBASE-${id}`)!;
 
 describe('验证基础六题：容器、采样与检查职责', () => {
   it('266题，四条公开复盘方向、两条技术基础方向，不改变原44原创与21道手撕', () => {
-    expect(questions).toHaveLength(266);
+    expect(questions).toHaveLength(466);
     expect(batch).toHaveLength(6);
     expect(batch.filter(q => q.source.kind === 'past_paper_compilation')).toHaveLength(4);
     expect(batch.filter(q => q.source.kind === 'practice_collection')).toHaveLength(2);

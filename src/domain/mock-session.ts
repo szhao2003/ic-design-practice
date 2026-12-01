@@ -49,6 +49,15 @@ export function buildMockPaper(pool: Question[], count: number, random = Math.ra
   return eligible.slice(0, count);
 }
 
+/** Fixed practice composition; not an official Beisen configuration or adaptive test. */
+export function buildAssessmentPaper(pool: Question[], random = Math.random): Question[] {
+  return (['verbal', 'data', 'graphic'] as const).flatMap(category => {
+    const picked = buildMockPaper(pool.filter(q => q.assessment?.category === category), 10, random);
+    if (picked.length !== 10) throw new Error('通用能力题量不足，每类需要10道可练题。');
+    return picked;
+  });
+}
+
 export function saveMockAnswer(session: MockSession, key: string, answer: Answer, at: string): MockSession {
   assertTimestamp(at);
   if (session.status !== 'active' || (session.deadlineAt && Date.parse(at) >= Date.parse(session.deadlineAt))) throw new Error('模拟卷已经结束，不能继续修改答案。');

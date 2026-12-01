@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-001",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "认证与测试的单向关系",
+    "promptMd": "所有通过认证的设备都完成测试。设备甲通过认证。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "甲完成测试"
+      },
+      {
+        "id": "B",
+        "textMd": "甲未通过认证"
+      },
+      {
+        "id": "C",
+        "textMd": "甲未测试"
+      },
+      {
+        "id": "D",
+        "textMd": "认证与测试没有关系"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。认证是完成测试的充分条件，甲满足前件，因此测试成立。不能将整体规则倒置为测试必认证。",
+      "B": "错误。此项不是必然成立；存在合法安排：{'认证': 是, '测试': 是}。",
+      "C": "错误。此项不是必然成立；存在合法安排：{'认证': 是, '测试': 是}。",
+      "D": "错误。此项不是必然成立；存在合法安排：{'认证': 是, '测试': 是}。"
+    },
+    "explanationMd": "**答案：A。**\n\n认证是完成测试的充分条件，甲满足前件，因此测试成立。不能将整体规则倒置为测试必认证。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**把“所有A是B”画成A集合包含在B集合内。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "充分条件"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "充分条件"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-002",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "没有培训能否获权限",
+    "promptMd": "获得权限必须先完成培训。甲没有完成培训。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "不能判断甲是否有权限"
+      },
+      {
+        "id": "B",
+        "textMd": "甲没有权限"
+      },
+      {
+        "id": "C",
+        "textMd": "甲有权限"
+      },
+      {
+        "id": "D",
+        "textMd": "甲已培训"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项不是必然成立；存在合法安排：{'权限': 否, '培训': 否}。",
+      "B": "正确。权限→培训；未培训是否定后件，因此可推出没有权限。这里使用的是逆否命题，不是随意否定前件。",
+      "C": "错误。此项不是必然成立；存在合法安排：{'权限': 否, '培训': 否}。",
+      "D": "错误。此项不是必然成立；存在合法安排：{'权限': 否, '培训': 否}。"
+    },
+    "explanationMd": "**答案：B。**\n\n权限→培训；未培训是否定后件，因此可推出没有权限。这里使用的是逆否命题，不是随意否定前件。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**必要条件缺失，就能排除目标成立。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "必要条件"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "必要条件"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-003",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "未加急是否必然不审核",
+    "promptMd": "若订单加急，则经理审核。订单甲没有加急。\n\n以下哪项可以出现？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "甲已加急且未审核"
+      },
+      {
+        "id": "B",
+        "textMd": "甲是加急单"
+      },
+      {
+        "id": "C",
+        "textMd": "甲仍可能被经理审核"
+      },
+      {
+        "id": "D",
+        "textMd": "甲已加急且被审核"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项不可能满足条件；所有满足题目条件的安排都排除此项。",
+      "B": "错误。此项不可能满足条件；所有满足题目条件的安排都排除此项。",
+      "C": "正确。非加急只是否定前件，不能排除其他审核原因。合法情形中甲审核与不审核都可能，因此“仍可能审核”成立。",
+      "D": "错误。此项不可能满足条件；所有满足题目条件的安排都排除此项。"
+    },
+    "explanationMd": "**答案：C。**\n\n非加急只是否定前件，不能排除其他审核原因。合法情形中甲审核与不审核都可能，因此“仍可能审核”成立。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**单向规则只约束前件成立时；前件不成立不作反向保证。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "否定前件错误"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "否定前件错误"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-004",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "两项资格缺一不可",
+    "promptMd": "入选需要同时通过笔试与面试。甲通过笔试，但未通过面试。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "甲一定入选"
+      },
+      {
+        "id": "B",
+        "textMd": "只过笔试就满足全部条件"
+      },
+      {
+        "id": "C",
+        "textMd": "甲通过了面试"
+      },
+      {
+        "id": "D",
+        "textMd": "甲不能入选"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项不是必然成立；存在合法安排：{'笔试': 是, '面试': 否, '入选': 否}。",
+      "B": "错误。此项不是必然成立；存在合法安排：{'笔试': 是, '面试': 否, '入选': 否}。",
+      "C": "错误。此项不是必然成立；存在合法安排：{'笔试': 是, '面试': 否, '入选': 否}。",
+      "D": "正确。入选→(笔试且面试)。面试这一必要部分未满足，因此入选不可能；有一项通过并不足够。"
+    },
+    "explanationMd": "**答案：D。**\n\n入选→(笔试且面试)。面试这一必要部分未满足，因此入选不可能；有一项通过并不足够。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**看到“同时”写AND，不能当成二选一。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "且或区分"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "且或区分"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-005",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "恰选一个方案",
+    "promptMd": "项目恰好选择A、B中的一个。已知没有选择A。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "选择B"
+      },
+      {
+        "id": "B",
+        "textMd": "A和B都不选"
+      },
+      {
+        "id": "C",
+        "textMd": "A和B都选"
+      },
+      {
+        "id": "D",
+        "textMd": "选择A"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。恰选一个同时包含“至少一个”和“不能两个”。A被排除后必须选择B。",
+      "B": "错误。此项不是必然成立；存在合法安排：{'A': 否, 'B': 是}。",
+      "C": "错误。此项不是必然成立；存在合法安排：{'A': 否, 'B': 是}。",
+      "D": "错误。此项不是必然成立；存在合法安排：{'A': 否, 'B': 是}。"
+    },
+    "explanationMd": "**答案：A。**\n\n恰选一个同时包含“至少一个”和“不能两个”。A被排除后必须选择B。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**“或者”是否排他要看题目，这里恰好一个已经明确。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "排他或"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "排他或"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-006",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "三个审批环节",
+    "promptMd": "若发货则已复核，若已复核则已登记。甲已发货。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "甲未复核"
+      },
+      {
+        "id": "B",
+        "textMd": "甲已登记"
+      },
+      {
+        "id": "C",
+        "textMd": "甲未登记"
+      },
+      {
+        "id": "D",
+        "textMd": "甲未发货"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项不是必然成立；存在合法安排：{'发货': 是, '复核': 是, '登记': 是}。",
+      "B": "正确。发货→复核→登记，可顺向连续推出登记。登记是链末，不能据此说所有登记都发货。",
+      "C": "错误。此项不是必然成立；存在合法安排：{'发货': 是, '复核': 是, '登记': 是}。",
+      "D": "错误。此项不是必然成立；存在合法安排：{'发货': 是, '复核': 是, '登记': 是}。"
+    },
+    "explanationMd": "**答案：B。**\n\n发货→复核→登记，可顺向连续推出登记。登记是链末，不能据此说所有登记都发货。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**沿箭头顺推，切勿把整条链反过来。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "蕴含链"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "蕴含链"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-007",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "并非两项都通过",
+    "promptMd": "甲并非同时通过A、B两项检查，且甲通过A。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "甲没有通过A"
+      },
+      {
+        "id": "B",
+        "textMd": "甲两项都未通过"
+      },
+      {
+        "id": "C",
+        "textMd": "甲没有通过B"
+      },
+      {
+        "id": "D",
+        "textMd": "甲通过B"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项不是必然成立；存在合法安排：{'A': 是, 'B': 否}。",
+      "B": "错误。此项不是必然成立；存在合法安排：{'A': 是, 'B': 否}。",
+      "C": "正确。并非(A且B)等价于非A或非B；A已通过，非A排除，因此只能非B。否定“都”并不直接等于两项都失败。",
+      "D": "错误。此项不是必然成立；存在合法安排：{'A': 是, 'B': 否}。"
+    },
+    "explanationMd": "**答案：C。**\n\n并非(A且B)等价于非A或非B；A已通过，非A排除，因此只能非B。否定“都”并不直接等于两项都失败。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**先把“并非都”展开，再代入已知通过项。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "德摩根"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "德摩根"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-008",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "部分成员的集合关系",
+    "promptMd": "所有研发成员都会使用工具T；有些研发成员参加过培训。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "题目保证存在的这名研发参训者不会用T"
+      },
+      {
+        "id": "B",
+        "textMd": "这名研发参训者未参加培训"
+      },
+      {
+        "id": "C",
+        "textMd": "这名参训者不是研发成员"
+      },
+      {
+        "id": "D",
+        "textMd": "至少有一名培训参加者会用T"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项不是必然成立；存在合法安排：{'研发': 是, '工具': 是, '培训': 是}。",
+      "B": "错误。此项不是必然成立；存在合法安排：{'研发': 是, '工具': 是, '培训': 是}。",
+      "C": "错误。此项不是必然成立；存在合法安排：{'研发': 是, '工具': 是, '培训': 是}。",
+      "D": "正确。取题目保证存在的“研发且参加培训”成员，他由全称条件还会用T，因此存在培训且会用T者。不能将这一存在结论推广成所有培训者。"
+    },
+    "explanationMd": "**答案：D。**\n\n取题目保证存在的“研发且参加培训”成员，他由全称条件还会用T，因此存在培训且会用T者。不能将这一存在结论推广成所有培训者。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**对“有些”引入一名见证者，再套用全称条件。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "量词交集"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "量词交集"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-009",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "四人排队的末位",
+    "promptMd": "甲乙丙丁占据1—4位，每位一人。甲在乙前一位；丙在第1位；丁在乙后。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "丁在第4位"
+      },
+      {
+        "id": "B",
+        "textMd": "甲在第1位"
+      },
+      {
+        "id": "C",
+        "textMd": "乙在第4位"
+      },
+      {
+        "id": "D",
+        "textMd": "丁在第2位"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。丙占1，甲乙相邻只能放2、3，丁在乙后只能是4。四个位置因相邻与先后一起被锁定。",
+      "B": "错误。此项不是必然成立；存在合法安排：{'甲': 2, '乙': 3, '丙': 1, '丁': 4}。",
+      "C": "错误。此项不是必然成立；存在合法安排：{'甲': 2, '乙': 3, '丙': 1, '丁': 4}。",
+      "D": "错误。此项不是必然成立；存在合法安排：{'甲': 2, '乙': 3, '丙': 1, '丁': 4}。"
+    },
+    "explanationMd": "**答案：A。**\n\n丙占1，甲乙相邻只能放2、3，丁在乙后只能是4。四个位置因相邻与先后一起被锁定。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**先放固定位置，再塞连续块。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "顺序紧邻"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "顺序紧邻"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-010",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "排队中的可行位置",
+    "promptMd": "甲乙丙丁占据1—4位。甲固定第1；乙与甲不相邻；丙在丁前。\n\n以下哪项可以出现？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "乙在第2位"
+      },
+      {
+        "id": "B",
+        "textMd": "乙在第3位"
+      },
+      {
+        "id": "C",
+        "textMd": "丙在第4位"
+      },
+      {
+        "id": "D",
+        "textMd": "丁在第2位"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项不可能满足条件；所有满足题目条件的安排都排除此项。",
+      "B": "正确。乙可在3或4。若乙在3，则丙2丁4，是一个合法例子；丙不能4、丁不能2、乙不能2。",
+      "C": "错误。此项不可能满足条件；所有满足题目条件的安排都排除此项。",
+      "D": "错误。此项不可能满足条件；所有满足题目条件的安排都排除此项。"
+    },
+    "explanationMd": "**答案：B。**\n\n乙可在3或4。若乙在3，则丙2丁4，是一个合法例子；丙不能4、丁不能2、乙不能2。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**问可能只需构造一例，同时排除其他不可能选项。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "非相邻排序"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "非相邻排序"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-011",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "三项任务的中间项",
+    "promptMd": "任务A、B、C各安排在1、2、3时段之一，不同任务不同时。A在B前，C在A后。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "C必在第3时段"
+      },
+      {
+        "id": "B",
+        "textMd": "A在第2时段"
+      },
+      {
+        "id": "C",
+        "textMd": "A在第1时段"
+      },
+      {
+        "id": "D",
+        "textMd": "B必在第2时段"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项不是必然成立；存在合法安排：{'A': 1, 'B': 3, 'C': 2}。",
+      "B": "错误。此项不是必然成立；存在合法安排：{'A': 1, 'B': 2, 'C': 3}。",
+      "C": "正确。A同时早于B和C，所以A必须最早；B、C之间没有条件，二者可以交换，不能固定其中谁居中。",
+      "D": "错误。此项不是必然成立；存在合法安排：{'A': 1, 'B': 3, 'C': 2}。"
+    },
+    "explanationMd": "**答案：C。**\n\nA同时早于B和C，所以A必须最早；B、C之间没有条件，二者可以交换，不能固定其中谁居中。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**共同先于两个任务，就锁定最早者；不要额外排序B与C。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "双条件夹序"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "双条件夹序"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-012",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "三人三任务",
+    "promptMd": "甲乙丙各承担设计D、测试T、文档W中的一项，互不相同。甲不做D也不做W；乙不做W。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "甲负责设计D"
+      },
+      {
+        "id": "B",
+        "textMd": "乙负责测试T"
+      },
+      {
+        "id": "C",
+        "textMd": "丙负责设计D"
+      },
+      {
+        "id": "D",
+        "textMd": "丙负责文档W"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项不是必然成立；存在合法安排：{'甲': 'T', '乙': 'D', '丙': 'W'}。",
+      "B": "错误。此项不是必然成立；存在合法安排：{'甲': 'T', '乙': 'D', '丙': 'W'}。",
+      "C": "错误。此项不是必然成立；存在合法安排：{'甲': 'T', '乙': 'D', '丙': 'W'}。",
+      "D": "正确。甲被排除D和W，只能T；乙不W且T已占，只能D；剩下W归丙。"
+    },
+    "explanationMd": "**答案：D。**\n\n甲被排除D和W，只能T；乙不W且T已占，只能D；剩下W归丙。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**优先找排除最多、候选仅一项的对象。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "人员匹配"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "人员匹配"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-013",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "三个方案至少选二",
+    "promptMd": "A、B、C三个方案至少选两个；若选A则不选B；已知选B。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "选择C且不选A"
+      },
+      {
+        "id": "B",
+        "textMd": "选择A且B"
+      },
+      {
+        "id": "C",
+        "textMd": "不选C"
+      },
+      {
+        "id": "D",
+        "textMd": "三项都选"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。B已选，与A互斥，所以A不选；至少两项要求再选C。只满足互斥而不满足数量还不够。",
+      "B": "错误。此项不是必然成立；存在合法安排：{'A': 否, 'B': 是, 'C': 是}。",
+      "C": "错误。此项不是必然成立；存在合法安排：{'A': 否, 'B': 是, 'C': 是}。",
+      "D": "错误。此项不是必然成立；存在合法安排：{'A': 否, 'B': 是, 'C': 是}。"
+    },
+    "explanationMd": "**答案：A。**\n\nB已选，与A互斥，所以A不选；至少两项要求再选C。只满足互斥而不满足数量还不够。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**先处理互斥，再补足数量下限。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "数量选择"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "数量选择"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-014",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "不同工艺的路线",
+    "promptMd": "若使用工艺A，就检查B；若不使用A，就检查C。至少检查B、C中的一项。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "A一定使用"
+      },
+      {
+        "id": "B",
+        "textMd": "B、C至少一项被检查"
+      },
+      {
+        "id": "C",
+        "textMd": "B一定检查"
+      },
+      {
+        "id": "D",
+        "textMd": "C一定检查"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项不是必然成立；存在合法安排：{'A': 否, 'B': 否, 'C': 是}。",
+      "B": "正确。按A使用与否分两种情况：前者B检查，后者C检查；不管走哪支，至少一个检查成立，但单独B或C都未必。",
+      "C": "错误。此项不是必然成立；存在合法安排：{'A': 否, 'B': 否, 'C': 是}。",
+      "D": "错误。此项不是必然成立；存在合法安排：{'A': 是, 'B': 是, 'C': 否}。"
+    },
+    "explanationMd": "**答案：B。**\n\n按A使用与否分两种情况：前者B检查，后者C检查；不管走哪支，至少一个检查成立，但单独B或C都未必。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**用排中分情况，再找两种情况下共有的结论。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "条件分支"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "条件分支"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-015",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "两人的相反说法",
+    "promptMd": "甲说“方案A被选”，乙说“方案A未被选”。题目只保证两人中恰有一人说真话，没有其他选择条件。\n\n以下哪项可以出现？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "两人同时说假话"
+      },
+      {
+        "id": "B",
+        "textMd": "A既选又不选"
+      },
+      {
+        "id": "C",
+        "textMd": "方案A可以被选"
+      },
+      {
+        "id": "D",
+        "textMd": "两人同时说真话"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项不可能满足条件；所有满足题目条件的安排都排除此项。",
+      "B": "错误。此项不可能满足条件；所有满足题目条件的安排都排除此项。",
+      "C": "正确。两句话互为否定，不论A真假都恰有一真，所以条件没有确定A。A被选或不选都合法，题目问可能，选择可以被选。",
+      "D": "错误。此项不可能满足条件；所有满足题目条件的安排都排除此项。"
+    },
+    "explanationMd": "**答案：C。**\n\n两句话互为否定，不论A真假都恰有一真，所以条件没有确定A。A被选或不选都合法，题目问可能，选择可以被选。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**互为否定的话天然一真一假，不额外提供对象真假信息。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "恰有一真"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "恰有一真"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-016",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "三份报告恰有一真",
+    "promptMd": "只有甲乙丙中的一人提交了文件。报告一说甲提交，报告二说乙提交，报告三说“乙没有提交”。三份报告恰有一份真实。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "乙没有提交"
+      },
+      {
+        "id": "B",
+        "textMd": "丙没有提交"
+      },
+      {
+        "id": "C",
+        "textMd": "甲提交"
+      },
+      {
+        "id": "D",
+        "textMd": "甲没有提交"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项不是必然成立；存在合法安排：{'提交': '乙'}。",
+      "B": "错误。此项不是必然成立；存在合法安排：{'提交': '丙'}。",
+      "C": "错误。此项不是必然成立；存在合法安排：{'提交': '乙'}。",
+      "D": "正确。报告二与三互为否定，总有一真；既然总共恰一真，报告一必假，因此甲没提交。乙与丙仍都可能。"
+    },
+    "explanationMd": "**答案：D。**\n\n报告二与三互为否定，总有一真；既然总共恰一真，报告一必假，因此甲没提交。乙与丙仍都可能。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**先找互否对子，剩余报告由总真话数直接定真假。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "真假数量联立"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "真假数量联立"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-017",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "两类资格互斥",
+    "promptMd": "任何持临时证的人都不能进入区域Z。甲能进入Z。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "甲不持临时证"
+      },
+      {
+        "id": "B",
+        "textMd": "甲持临时证"
+      },
+      {
+        "id": "C",
+        "textMd": "甲持临时证且能进入Z"
+      },
+      {
+        "id": "D",
+        "textMd": "甲不能进入Z"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。临时证与能进Z两个集合不相交，甲属于后者，因此不属于前者。非临时证不自动保证其他准入条件。",
+      "B": "错误。此项不是必然成立；存在合法安排：{'临时证': 否, '进Z': 是}。",
+      "C": "错误。此项不是必然成立；存在合法安排：{'临时证': 否, '进Z': 是}。",
+      "D": "错误。此项不是必然成立；存在合法安排：{'临时证': 否, '进Z': 是}。"
+    },
+    "explanationMd": "**答案：A。**\n\n临时证与能进Z两个集合不相交，甲属于后者，因此不属于前者。非临时证不自动保证其他准入条件。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**将“任何A都不B”视作两个不相交集合。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "集合不相交"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "集合不相交"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-018",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "双向规则的区别",
+    "promptMd": "系统规定：当且仅当开关A和B状态相同，指示灯L亮。已知A开、B关。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "B开"
+      },
+      {
+        "id": "B",
+        "textMd": "L不亮"
+      },
+      {
+        "id": "C",
+        "textMd": "L亮"
+      },
+      {
+        "id": "D",
+        "textMd": "A关"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项不是必然成立；存在合法安排：{'A': 是, 'B': 否, 'L': 否}。",
+      "B": "正确。当且仅当是双向等价。A真B假，不同状态，所以L必须假；不能只把规则当成“相同则亮”而忽略反向。",
+      "C": "错误。此项不是必然成立；存在合法安排：{'A': 是, 'B': 否, 'L': 否}。",
+      "D": "错误。此项不是必然成立；存在合法安排：{'A': 是, 'B': 否, 'L': 否}。"
+    },
+    "explanationMd": "**答案：B。**\n\n当且仅当是双向等价。A真B假，不同状态，所以L必须假；不能只把规则当成“相同则亮”而忽略反向。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**把当且仅当写成等号，再代入条件。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "条件等价"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "条件等价"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-019",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "两人到两个班次",
+    "promptMd": "甲乙丙分到早班E或晚班L，每班至少1人。甲乙不同班；乙丙同班。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "乙必在晚班"
+      },
+      {
+        "id": "B",
+        "textMd": "三个同班"
+      },
+      {
+        "id": "C",
+        "textMd": "甲与丙不同班"
+      },
+      {
+        "id": "D",
+        "textMd": "甲必在早班"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项不是必然成立；存在合法安排：{'甲': 'L', '乙': 'E', '丙': 'E'}。",
+      "B": "错误。此项不是必然成立；存在合法安排：{'甲': 'E', '乙': 'L', '丙': 'L'}。",
+      "C": "正确。乙丙作为一个同班块，甲与乙异班，因此也与丙异班。整体早晚互换仍合法，不能固定任何人的具体班次。",
+      "D": "错误。此项不是必然成立；存在合法安排：{'甲': 'L', '乙': 'E', '丙': 'E'}。"
+    },
+    "explanationMd": "**答案：C。**\n\n乙丙作为一个同班块，甲与乙异班，因此也与丙异班。整体早晚互换仍合法，不能固定任何人的具体班次。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**先把同组对象合并，再处理不同组关系。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "容量与冲突"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "容量与冲突"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-LOGIC-020",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "logic-reasoning",
+    "type": "single_choice",
+    "title": "一条反例能否否定所有",
+    "promptMd": "待检验说法是“每个进入试点的团队都提高效率”。记录中团队甲进入试点，但效率没有提高。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "甲属于试点且效率提高，不构成反例"
+      },
+      {
+        "id": "B",
+        "textMd": "甲未进入试点且效率提高，不构成反例"
+      },
+      {
+        "id": "C",
+        "textMd": "甲未进入试点且效率未提高，不构成反例"
+      },
+      {
+        "id": "D",
+        "textMd": "甲属于试点且效率未提高，构成反例"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项不是必然成立；存在合法安排：{'试点': 是, '提高': 否}。",
+      "B": "错误。此项不是必然成立；存在合法安排：{'试点': 是, '提高': 否}。",
+      "C": "错误。此项不是必然成立；存在合法安排：{'试点': 是, '提高': 否}。",
+      "D": "正确。全称命题只需一个满足前件却不满足后件的实例即可反驳。反例否定“所有都提高”，并不证明“所有都没提高”。"
+    },
+    "explanationMd": "**答案：D。**\n\n全称命题只需一个满足前件却不满足后件的实例即可反驳。反例否定“所有都提高”，并不证明“所有都没提高”。 可将条件转成约束逐一排除。题目未明确的关系不能凭生活经验补上；“可能”只需找到一个合法例子，“必然”必须在所有合法安排下成立。\n\n**快速方法：**反驳全称用一条反例；不要把否定全称再变成另一条全称。",
+    "commonMistakes": [
+      "把充分条件当成必要条件或倒用蕴含。",
+      "找到一种安排就当作所有安排的必然结论。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "逻辑判断",
+      "反例与全称"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "logic",
+      "skill": "反例与全称"
+    },
+    "source": {
+      "kind": "practice_collection",
+      "evidenceGrade": "C",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.beisen.com/product/evaluation/cata/",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "北森官方CATA介绍仅支持认知能力维度，不包含本题具体题面或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  }
+]

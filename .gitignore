@@ -21,3 +21,5 @@ Thumbs.db
 
 .tools/
 .rtl-build/
+
+__pycache__/

@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-001",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "主旨 · 试点与推广",
+    "promptMd": "**阅读材料**\n\n一家企业试行弹性到岗后，员工满意度上升。但客服和设备巡检岗位仍需固定时段在岗。管理者据此认为，弹性制度应按岗位工作方式设计，再观察服务质量，而不宜全公司采用同一时间表。\n\n最能概括材料主旨的是哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "员工满意度越高服务质量必然越好"
+      },
+      {
+        "id": "B",
+        "textMd": "所有岗位都应取消固定到岗时间"
+      },
+      {
+        "id": "C",
+        "textMd": "设备巡检岗位不需要关注满意度"
+      },
+      {
+        "id": "D",
+        "textMd": "弹性制度需要结合岗位特点并评估效果"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。满意度与服务质量的必然因果未被证明。",
+      "B": "错误。直接违背固定在岗岗位的限制。",
+      "C": "错误。岗位不能弹性不等于无需关注员工感受。",
+      "D": "正确。结论落在“按岗位设计、观察效果”，同时照顾试点收益与岗位限制。"
+    },
+    "explanationMd": "**答案：D。**\n\n正确。结论落在“按岗位设计、观察效果”，同时照顾试点收益与岗位限制。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找转折或结论，再检验概括是否同时覆盖前后内容。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "段落主旨"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "段落主旨"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-002",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "主旨 · 数据清洗的价值",
+    "promptMd": "**阅读材料**\n\n某团队上线新看板，最初把时间用于增加图表。后来发现，各部门对“有效订单”的定义不同，同一指标得出多组结果。统一口径后，即使图表数量减少，跨部门讨论反而更有效。\n\n最能概括材料主旨的是哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "统一指标口径比单纯增加展示形式更关键"
+      },
+      {
+        "id": "B",
+        "textMd": "减少所有图表都能提升讨论效率"
+      },
+      {
+        "id": "C",
+        "textMd": "所有数据差异都源于部门不合作"
+      },
+      {
+        "id": "D",
+        "textMd": "新看板不适合跨部门使用"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。前后转折强调口径统一使信息可比较。",
+      "B": "错误。材料不是论证图表越少越好。",
+      "C": "错误。未涉及合作态度，更没有穷尽所有差异来源。",
+      "D": "错误。统一口径后的看板恰好改善讨论。"
+    },
+    "explanationMd": "**答案：A。**\n\n正确。前后转折强调口径统一使信息可比较。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找转折或结论，再检验概括是否同时覆盖前后内容。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "段落主旨"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "段落主旨"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-003",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "主旨 · 自动化与异常处理",
+    "promptMd": "**阅读材料**\n\n仓库自动分拣减少了常规包裹的人工处理，但破损标签和超规格件仍需人工判断。团队将节省的人力投入异常处理培训，使自动化与人工经验相互配合。\n\n最能概括材料主旨的是哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "培训只适用于未使用自动化的仓库"
+      },
+      {
+        "id": "B",
+        "textMd": "自动化落地仍需要与异常处理能力配合"
+      },
+      {
+        "id": "C",
+        "textMd": "自动化最终应取消所有人工判断"
+      },
+      {
+        "id": "D",
+        "textMd": "异常件增加说明自动化没有价值"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。培训恰发生在已自动化的团队。",
+      "B": "正确。材料并列常规提效与异常人工判断，落点是配合。",
+      "C": "错误。以“所有”取消了材料明确保留的人工职责。",
+      "D": "错误。异常件仍存在不等于常规自动化无收益。"
+    },
+    "explanationMd": "**答案：B。**\n\n正确。材料并列常规提效与异常人工判断，落点是配合。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找转折或结论，再检验概括是否同时覆盖前后内容。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "段落主旨"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "段落主旨"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-004",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "主旨 · 创新的反馈周期",
+    "promptMd": "**阅读材料**\n\n产品团队每月发布一次小改进，并跟踪用户是否继续使用。它没有把发布数量当作唯一成绩，因为多次上线也可能只增加复杂度。团队更重视改动是否解决重复出现的使用障碍。\n\n最能概括材料主旨的是哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "产品复杂度只能通过停止发布降低"
+      },
+      {
+        "id": "B",
+        "textMd": "用户留存是所有行业唯一的创新指标"
+      },
+      {
+        "id": "C",
+        "textMd": "评价改进应关注实际问题是否得到解决"
+      },
+      {
+        "id": "D",
+        "textMd": "发布越频繁产品就一定越好"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。未给出唯一降低复杂度的方法。",
+      "B": "错误。材料没有推广到所有行业或唯一指标。",
+      "C": "正确。小步发布是手段，解决使用障碍才是评价重点。",
+      "D": "错误。材料明确否定只以次数衡量。"
+    },
+    "explanationMd": "**答案：C。**\n\n正确。小步发布是手段，解决使用障碍才是评价重点。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找转折或结论，再检验概括是否同时覆盖前后内容。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "段落主旨"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "段落主旨"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-005",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "主旨 · 远程协作的信息",
+    "promptMd": "**阅读材料**\n\n远程团队不是缺少会议，而是经常在会议后找不到决定的依据。后来团队把讨论背景、取舍和负责人写成简短记录，新成员也能理解决定。会议次数基本不变，重复沟通却减少了。\n\n最能概括材料主旨的是哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "所有会议都应改为书面沟通"
+      },
+      {
+        "id": "B",
+        "textMd": "只要增加会议就能解决信息缺失"
+      },
+      {
+        "id": "C",
+        "textMd": "新成员不需要参加团队讨论"
+      },
+      {
+        "id": "D",
+        "textMd": "可追溯的决策记录有助于减少重复沟通"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。会议数量不变，未主张全部取消。",
+      "B": "错误。材料起点就指出并非缺少会议。",
+      "C": "错误。能读记录不等于无需参与讨论。",
+      "D": "正确。变更的是记录方式，改善的是理解与追溯。"
+    },
+    "explanationMd": "**答案：D。**\n\n正确。变更的是记录方式，改善的是理解与追溯。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找转折或结论，再检验概括是否同时覆盖前后内容。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "段落主旨"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "段落主旨"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-006",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "主旨 · 成本与可靠性",
+    "promptMd": "**阅读材料**\n\n采购部门发现，最低报价方案的维修等待时间较长，停机损失可能抵消差价。因此，比较供应商时除购置价格外，还应计入维护、交付和停机风险。\n\n最能概括材料主旨的是哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "采购决策应比较全周期成本与风险"
+      },
+      {
+        "id": "B",
+        "textMd": "最低报价供应商必然最不可靠"
+      },
+      {
+        "id": "C",
+        "textMd": "价格越高停机风险越低"
+      },
+      {
+        "id": "D",
+        "textMd": "购置价格不应再纳入比较"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。结论从单次价格扩展到全周期成本。",
+      "B": "错误。“可能”不能升级为所有低报价都不可靠。",
+      "C": "错误。未建立价格与风险的单调关系。",
+      "D": "错误。材料说除价格外还应计入其他因素，不是排除价格。"
+    },
+    "explanationMd": "**答案：A。**\n\n正确。结论从单次价格扩展到全周期成本。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找转折或结论，再检验概括是否同时覆盖前后内容。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "段落主旨"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "段落主旨"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-007",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "主旨 · 培训的迁移",
+    "promptMd": "**阅读材料**\n\n培训后测试分数提高，并不保证员工在真实业务中会使用新方法。某企业因此安排工作场景演练和主管反馈，检查员工是否能把知识用于具体问题。\n\n最能概括材料主旨的是哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "只要演练一次就能保证所有人掌握"
+      },
+      {
+        "id": "B",
+        "textMd": "培训评价还应关注知识在工作中的运用"
+      },
+      {
+        "id": "C",
+        "textMd": "培训测试没有任何参考价值"
+      },
+      {
+        "id": "D",
+        "textMd": "主管反馈可以完全代替培训内容"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。未承诺单次演练或全员必然掌握。",
+      "B": "正确。材料要补充实际迁移评价，而非否定知识测试。",
+      "C": "错误。不能保证迁移不等于测试毫无价值。",
+      "D": "错误。反馈是补充环节，不是内容的替代品。"
+    },
+    "explanationMd": "**答案：B。**\n\n正确。材料要补充实际迁移评价，而非否定知识测试。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找转折或结论，再检验概括是否同时覆盖前后内容。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "段落主旨"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "段落主旨"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-008",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "主旨 · 隐私与数据价值",
+    "promptMd": "**阅读材料**\n\n更多数据未必带来更好的服务。某平台先明确需要解决的问题，再只收集必要信息，并设置保存期限。它认为，明确用途与减少无关数据也能提升分析效率。\n\n最能概括材料主旨的是哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "保存期限越长分析效率越高"
+      },
+      {
+        "id": "B",
+        "textMd": "保护隐私就不能进行数据分析"
+      },
+      {
+        "id": "C",
+        "textMd": "数据收集应围绕明确用途并遵循必要性"
+      },
+      {
+        "id": "D",
+        "textMd": "服务质量仅取决于数据数量"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。未建立期限与效率的正比关系。",
+      "B": "错误。材料展示的是兼顾必要收集与分析。",
+      "C": "正确。先定问题、只收必要数据是材料主线。",
+      "D": "错误。开头直接否定数据多必然更好。"
+    },
+    "explanationMd": "**答案：C。**\n\n正确。先定问题、只收必要数据是材料主线。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找转折或结论，再检验概括是否同时覆盖前后内容。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "段落主旨"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "段落主旨"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-009",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "主旨 · 试验中的失败",
+    "promptMd": "**阅读材料**\n\n研发团队把一次未达到目标的试验记录下来，保留操作条件和异常现象。后续团队据此排除了重复路线。负责人认为，失败若能形成可复用知识，也有价值。\n\n最能概括材料主旨的是哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "没有达到目标的试验都等于成功"
+      },
+      {
+        "id": "B",
+        "textMd": "研发应尽量选择注定失败的路线"
+      },
+      {
+        "id": "C",
+        "textMd": "试验结果不如操作记录重要"
+      },
+      {
+        "id": "D",
+        "textMd": "完整记录能使失败经验成为可复用知识"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。没有把失败改称达到技术目标。",
+      "B": "错误。未主张以失败为目的。",
+      "C": "错误。未给两者价值作绝对排序。",
+      "D": "正确。价值来自可复用和减少重复探索，不是失败本身。"
+    },
+    "explanationMd": "**答案：D。**\n\n正确。价值来自可复用和减少重复探索，不是失败本身。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找转折或结论，再检验概括是否同时覆盖前后内容。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "段落主旨"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "段落主旨"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-010",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "主旨 · 服务标准的边界",
+    "promptMd": "**阅读材料**\n\n统一客服话术能减少遗漏，但在投诉原因差异较大时，机械照读可能忽略真正需求。企业因此保留必要检查项，同时允许客服在授权范围内调整沟通方式。\n\n最能概括材料主旨的是哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "服务标准应与适度的情境判断结合"
+      },
+      {
+        "id": "B",
+        "textMd": "统一话术应在所有岗位废除"
+      },
+      {
+        "id": "C",
+        "textMd": "客服应不受任何授权限制地处理问题"
+      },
+      {
+        "id": "D",
+        "textMd": "客户投诉都由话术统一导致"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。材料同时保留标准检查和授权内调整。",
+      "B": "错误。调整不是全面废除。",
+      "C": "错误。明确有授权范围。",
+      "D": "错误。没有把所有投诉都归因于话术。"
+    },
+    "explanationMd": "**答案：A。**\n\n正确。材料同时保留标准检查和授权内调整。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找转折或结论，再检验概括是否同时覆盖前后内容。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "段落主旨"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "段落主旨"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-011",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "主旨 · 效率指标的副作用",
+    "promptMd": "**阅读材料**\n\n部门按处理工单数量排名后，简单工单很快完成，复杂问题却被反复转交。后来考核加入一次解决率与用户反馈，鼓励团队处理真正困难的问题。\n\n最能概括材料主旨的是哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "用户反馈越多代表处理数量越少"
+      },
+      {
+        "id": "B",
+        "textMd": "单一数量指标可能诱发偏差，需要补充质量指标"
+      },
+      {
+        "id": "C",
+        "textMd": "所有排名制度都必然伤害用户"
+      },
+      {
+        "id": "D",
+        "textMd": "复杂问题不应进入服务考核"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。未建立两指标的反向数量关系。",
+      "B": "正确。数量激励的偏差通过质量维度纠正。",
+      "C": "错误。单一指标的问题不能概括全部排名制度。",
+      "D": "错误。新考核恰希望鼓励解决复杂问题。"
+    },
+    "explanationMd": "**答案：B。**\n\n正确。数量激励的偏差通过质量维度纠正。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找转折或结论，再检验概括是否同时覆盖前后内容。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "段落主旨"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "段落主旨"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-012",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "主旨 · 预测与行动",
+    "promptMd": "**阅读材料**\n\n需求预测给出多个可能区间。企业没有只押注最乐观结果，而是针对不同需求准备调整产量的方案。预测的作用，是帮助决策者识别不确定性，而非消除它。\n\n最能概括材料主旨的是哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "最乐观情形总是最值得准备"
+      },
+      {
+        "id": "B",
+        "textMd": "只要预测准确就不需要应急方案"
+      },
+      {
+        "id": "C",
+        "textMd": "预测应帮助决策应对不确定性"
+      },
+      {
+        "id": "D",
+        "textMd": "可靠预测必须只给出一个精确数值"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。企业明确没有只押注最乐观。",
+      "B": "错误。预测不能消除不确定性。",
+      "C": "正确。区间预测与不同调整方案共同服务于风险应对。",
+      "D": "错误。材料接受多个可能区间。"
+    },
+    "explanationMd": "**答案：C。**\n\n正确。区间预测与不同调整方案共同服务于风险应对。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找转折或结论，再检验概括是否同时覆盖前后内容。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "easy",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "段落主旨"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "段落主旨"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-013",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "细节 · 预约与到场",
+    "promptMd": "**阅读材料**\n\n培训需提前一天预约，每场最多20人。预约成功者当天可入场；未预约者只有在开场前仍有空位且经工作人员确认后才能参加。\n\n以下哪项与材料一致？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "每场至少20人才能开课"
+      },
+      {
+        "id": "B",
+        "textMd": "只要未预约就绝不允许参加"
+      },
+      {
+        "id": "C",
+        "textMd": "预约成功者必须再排队抽签"
+      },
+      {
+        "id": "D",
+        "textMd": "未预约者可能在有空位并获确认时参加"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。20是上限，不是开场下限。",
+      "B": "错误。忽略了例外参加条件。",
+      "C": "错误。材料未提抽签。",
+      "D": "正确。完整保留有空位与获确认两个条件。"
+    },
+    "explanationMd": "**答案：D。**\n\n正确。完整保留有空位与获确认两个条件。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先圈“最多、只有、至少、可以、必然”等限定词，再回原文逐项核对。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "细节理解"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "细节理解"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-014",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "细节 · 退款时间",
+    "promptMd": "**阅读材料**\n\n线上课程购买后7日内，若未开始学习可申请退款；已经开始学习的订单不适用该规则。提交申请后审核，审核通过才退还费用。\n\n以下哪项可以直接确定？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "购买5日且未学习者可以申请，但不保证申请必然通过"
+      },
+      {
+        "id": "B",
+        "textMd": "购买7日内任何订单都自动退款"
+      },
+      {
+        "id": "C",
+        "textMd": "开始学习后7日内仍必然退款"
+      },
+      {
+        "id": "D",
+        "textMd": "提交申请与收到退款是同一步"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。区分申请资格、审核和最终退款。",
+      "B": "错误。忽略未开始学习和审核条件。",
+      "C": "错误。已经学习者明确不适用。",
+      "D": "错误。材料给出中间审核环节。"
+    },
+    "explanationMd": "**答案：A。**\n\n正确。区分申请资格、审核和最终退款。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先圈“最多、只有、至少、可以、必然”等限定词，再回原文逐项核对。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "细节理解"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "细节理解"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-015",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "细节 · 样本范围",
+    "promptMd": "**阅读材料**\n\n调查只覆盖某园区自愿填写问卷的120名员工，80人表示希望增加午间运动设施。报告注明结果反映参与者意见，不代表所有园区或所有员工。\n\n以下哪项是材料直接支持的事实？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "没有填写问卷者都反对增加设施"
+      },
+      {
+        "id": "B",
+        "textMd": "参与问卷者中有80人希望增加设施"
+      },
+      {
+        "id": "C",
+        "textMd": "所有员工中三分之二都支持增加设施"
+      },
+      {
+        "id": "D",
+        "textMd": "其他园区员工一定持相同意见"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。未参加不能等同反对。",
+      "B": "正确。范围和人数均未改变。",
+      "C": "错误。把自愿参与样本推到全体。",
+      "D": "错误。没有其他园区信息。"
+    },
+    "explanationMd": "**答案：B。**\n\n正确。范围和人数均未改变。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先圈“最多、只有、至少、可以、必然”等限定词，再回原文逐项核对。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "细节理解"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "细节理解"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-016",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "细节 · 节能项目",
+    "promptMd": "**阅读材料**\n\n某楼宇改造前每月用电10万度，改造后试运行两个月分别为8.5万度和9万度。同期入驻人数也下降。报告没有分离改造与人数变化各自的影响。\n\n以下哪项不能从材料推出？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "人数变化可能影响用电比较"
+      },
+      {
+        "id": "B",
+        "textMd": "报告没有给出改造的独立节能贡献"
+      },
+      {
+        "id": "C",
+        "textMd": "用电减少全部由改造造成"
+      },
+      {
+        "id": "D",
+        "textMd": "试运行两个月用电均低于改造前月度值"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。此项与材料保留的影响因素一致。",
+      "B": "错误。材料明确说明未分离贡献。",
+      "C": "正确。这是不能推出的选项，因果贡献没有分离。",
+      "D": "错误。此项能推出，8.5和9都小于10。"
+    },
+    "explanationMd": "**答案：C。**\n\n正确。这是不能推出的选项，因果贡献没有分离。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先圈“最多、只有、至少、可以、必然”等限定词，再回原文逐项核对。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "细节理解"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "细节理解"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-017",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "细节 · 共享设备",
+    "promptMd": "**阅读材料**\n\n打印设备只允许登记用户使用。登记不收费用，但使用耗材按实际用量计费。每次使用后须在系统提交用量，故障报修不计耗材费用。\n\n以下哪项理解正确？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "未登记者支付耗材费就能使用"
+      },
+      {
+        "id": "B",
+        "textMd": "报修也按一次标准耗材量收费"
+      },
+      {
+        "id": "C",
+        "textMd": "提交用量只针对登记当天"
+      },
+      {
+        "id": "D",
+        "textMd": "免费登记不意味着耗材免费"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。支付费用不能替代登记资格。",
+      "B": "错误。故障报修明确不计耗材费。",
+      "C": "错误。要求每次使用后提交。",
+      "D": "正确。登记费用和使用费用分别规定。"
+    },
+    "explanationMd": "**答案：D。**\n\n正确。登记费用和使用费用分别规定。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先圈“最多、只有、至少、可以、必然”等限定词，再回原文逐项核对。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "细节理解"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "细节理解"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-018",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "细节 · 上线安排",
+    "promptMd": "**阅读材料**\n\nA功能计划周二上线，B功能需在A稳定运行至少一天后上线；若A出现阻断故障，B延期。材料未给出实际故障情况，也未承诺B一定在周三上线。\n\n以下哪项必然成立？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "B不能在A稳定运行满一天之前按该计划上线"
+      },
+      {
+        "id": "B",
+        "textMd": "B一定周三上线"
+      },
+      {
+        "id": "C",
+        "textMd": "A一定不发生故障"
+      },
+      {
+        "id": "D",
+        "textMd": "B延期说明A必然出现阻断故障"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。是B上线的必要前置条件。",
+      "B": "错误。计划与实际不等，稳定情况未知。",
+      "C": "错误。材料没有实际故障结论。",
+      "D": "错误。可能还有其他延期原因，只有故障则延期的单向条件。"
+    },
+    "explanationMd": "**答案：A。**\n\n正确。是B上线的必要前置条件。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先圈“最多、只有、至少、可以、必然”等限定词，再回原文逐项核对。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "细节理解"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "细节理解"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-019",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "细节 · 试用账号",
+    "promptMd": "**阅读材料**\n\n试用账号有效30天，限一个团队最多5人共同使用。到期后数据保留7天供导出，保留期间不能继续编辑。升级付费后能否恢复编辑，材料没有说明。\n\n以下哪项正确？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "升级后一定恢复原有编辑权限"
+      },
+      {
+        "id": "B",
+        "textMd": "到期后的数据保留期允许导出，但不允许继续编辑"
+      },
+      {
+        "id": "C",
+        "textMd": "试用可无限续期"
+      },
+      {
+        "id": "D",
+        "textMd": "最多5人表示一个人不能申请"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。升级后政策未说明。",
+      "B": "正确。保留用途与编辑权限有明确区分。",
+      "C": "错误。材料只给30天有效期。",
+      "D": "错误。最多5人不排除1人。"
+    },
+    "explanationMd": "**答案：B。**\n\n正确。保留用途与编辑权限有明确区分。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先圈“最多、只有、至少、可以、必然”等限定词，再回原文逐项核对。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "细节理解"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "细节理解"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-020",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "细节 · 抽检结论",
+    "promptMd": "**阅读材料**\n\n仓库从当天到货中随机抽检50件，发现2件标签错误。工作人员将这两件隔离，并建议扩大检查。材料没有说明剩余货物的实际错误数量。\n\n以下哪项超出了材料证据？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "已发现的错误件被隔离"
+      },
+      {
+        "id": "B",
+        "textMd": "工作人员建议扩大检查"
+      },
+      {
+        "id": "C",
+        "textMd": "当天全部货物恰好只有2件错误"
+      },
+      {
+        "id": "D",
+        "textMd": "抽检样本中发现2件标签错误"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。隔离处理有直接证据。",
+      "B": "错误。建议扩大检查已明确给出。",
+      "C": "正确。“恰好只有”把样本发现当作全体精确结果。",
+      "D": "错误。此项是材料原有事实，未越界。"
+    },
+    "explanationMd": "**答案：C。**\n\n正确。“恰好只有”把样本发现当作全体精确结果。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先圈“最多、只有、至少、可以、必然”等限定词，再回原文逐项核对。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "细节理解"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "细节理解"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-021",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "判断 · 销售与利润",
+    "promptMd": "**阅读材料**\n\n公司今年销售额高于去年，但材料没有提供成本、税费或利润数据。\n\n仅依据材料判断：“公司今年利润高于去年”。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "材料能够确定该说法错误"
+      },
+      {
+        "id": "B",
+        "textMd": "材料信息不足，无法判断该说法"
+      },
+      {
+        "id": "C",
+        "textMd": "材料自身前后矛盾，不能使用"
+      },
+      {
+        "id": "D",
+        "textMd": "材料能够确定该说法正确"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。只有与材料矛盾才能判错，缺信息不等于错。",
+      "B": "正确。销售额增加不能单独决定利润，成本变化未知，因此无法判断。",
+      "C": "错误。材料所给事实没有自相矛盾，争议在待判断结论。",
+      "D": "错误。不能把缺失的信息补为成立。"
+    },
+    "explanationMd": "**答案：B。**\n\n正确。销售额增加不能单独决定利润，成本变化未知，因此无法判断。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**“未说明”与“明确相反”分开；只在有充分文本证据时判正确或错误。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "结论判断"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "结论判断"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-022",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "判断 · 全体与部分",
+    "promptMd": "**阅读材料**\n\n所有通过安全认证的设备都完成了耐压试验。设备甲通过了安全认证。\n\n仅依据材料判断：“设备甲完成了耐压试验”。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "材料能够确定该说法正确"
+      },
+      {
+        "id": "B",
+        "textMd": "材料能够确定该说法错误"
+      },
+      {
+        "id": "C",
+        "textMd": "材料信息不足，无法判断该说法"
+      },
+      {
+        "id": "D",
+        "textMd": "材料自身前后矛盾，不能使用"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。甲属于通过认证的设备集合，按全称规则必定完成耐压试验。",
+      "B": "错误。只有与材料矛盾才能判错，缺信息不等于错。",
+      "C": "错误。已能由明确前提确定时，不应再判信息不足。",
+      "D": "错误。材料所给事实没有自相矛盾，争议在待判断结论。"
+    },
+    "explanationMd": "**答案：A。**\n\n正确。甲属于通过认证的设备集合，按全称规则必定完成耐压试验。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**“未说明”与“明确相反”分开；只在有充分文本证据时判正确或错误。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "结论判断"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "结论判断"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-023",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "判断 · 否定推断",
+    "promptMd": "**阅读材料**\n\n所有入选展示的方案都经过匿名评审。方案乙没有经过匿名评审。\n\n仅依据材料判断：“方案乙入选了展示”。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "材料自身前后矛盾，不能使用"
+      },
+      {
+        "id": "B",
+        "textMd": "材料能够确定该说法正确"
+      },
+      {
+        "id": "C",
+        "textMd": "材料能够确定该说法错误"
+      },
+      {
+        "id": "D",
+        "textMd": "材料信息不足，无法判断该说法"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。材料所给事实没有自相矛盾，争议在待判断结论。",
+      "B": "错误。不能把缺失的信息补为成立。",
+      "C": "正确。入选必经过评审，乙未评审，因此不可能入选，结论与条件矛盾。",
+      "D": "错误。已能由明确前提确定时，不应再判信息不足。"
+    },
+    "explanationMd": "**答案：C。**\n\n正确。入选必经过评审，乙未评审，因此不可能入选，结论与条件矛盾。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**“未说明”与“明确相反”分开；只在有充分文本证据时判正确或错误。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "结论判断"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "结论判断"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-024",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "判断 · 相关与因果",
+    "promptMd": "**阅读材料**\n\n一个自愿参加的学习小组平均考分比未参加者高，材料未控制学习基础和投入时间。\n\n仅依据材料判断：“参加该小组必然使每个人考分提高”。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "材料信息不足，无法判断该说法"
+      },
+      {
+        "id": "B",
+        "textMd": "材料自身前后矛盾，不能使用"
+      },
+      {
+        "id": "C",
+        "textMd": "材料能够确定该说法正确"
+      },
+      {
+        "id": "D",
+        "textMd": "材料能够确定该说法错误"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。只给群体相关，未控制基础，也没有每个人前后比较，不能得出必然因果。",
+      "B": "错误。材料所给事实没有自相矛盾，争议在待判断结论。",
+      "C": "错误。不能把缺失的信息补为成立。",
+      "D": "错误。只有与材料矛盾才能判错，缺信息不等于错。"
+    },
+    "explanationMd": "**答案：A。**\n\n正确。只给群体相关，未控制基础，也没有每个人前后比较，不能得出必然因果。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**“未说明”与“明确相反”分开；只在有充分文本证据时判正确或错误。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "结论判断"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "结论判断"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-025",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "判断 · 时序与状态",
+    "promptMd": "**阅读材料**\n\n某系统本周一上午完成维护，周二上午正常运行。材料未说明其余时段的运行情况。\n\n仅依据材料判断：“系统本周二上午正常运行”。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "材料能够确定该说法错误"
+      },
+      {
+        "id": "B",
+        "textMd": "材料信息不足，无法判断该说法"
+      },
+      {
+        "id": "C",
+        "textMd": "材料自身前后矛盾，不能使用"
+      },
+      {
+        "id": "D",
+        "textMd": "材料能够确定该说法正确"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。只有与材料矛盾才能判错，缺信息不等于错。",
+      "B": "错误。已能由明确前提确定时，不应再判信息不足。",
+      "C": "错误。材料所给事实没有自相矛盾，争议在待判断结论。",
+      "D": "正确。这是材料直接陈述的时段事实，无需推断全天或整周。"
+    },
+    "explanationMd": "**答案：D。**\n\n正确。这是材料直接陈述的时段事实，无需推断全天或整周。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**“未说明”与“明确相反”分开；只在有充分文本证据时判正确或错误。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "结论判断"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "结论判断"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-026",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "判断 · 必要条件遗漏",
+    "promptMd": "**阅读材料**\n\n申请高级权限必须先完成培训。甲尚未完成培训。\n\n仅依据材料判断：“甲目前满足申请高级权限的所有前置条件”。",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "材料能够确定该说法正确"
+      },
+      {
+        "id": "B",
+        "textMd": "材料能够确定该说法错误"
+      },
+      {
+        "id": "C",
+        "textMd": "材料信息不足，无法判断该说法"
+      },
+      {
+        "id": "D",
+        "textMd": "材料自身前后矛盾，不能使用"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。不能把缺失的信息补为成立。",
+      "B": "正确。完成培训是必要条件，甲尚未满足，因此不可能已满足所有前置条件。",
+      "C": "错误。已能由明确前提确定时，不应再判信息不足。",
+      "D": "错误。材料所给事实没有自相矛盾，争议在待判断结论。"
+    },
+    "explanationMd": "**答案：B。**\n\n正确。完成培训是必要条件，甲尚未满足，因此不可能已满足所有前置条件。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**“未说明”与“明确相反”分开；只在有充分文本证据时判正确或错误。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "结论判断"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "结论判断"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-027",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "填空 · 必须与必需",
+    "promptMd": "**阅读材料**\n\n为保证施工安全，进入作业区____佩戴安全帽；安全帽是现场____的防护用品。\n\n依次填入空缺最恰当的一项是？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "必需／必需"
+      },
+      {
+        "id": "B",
+        "textMd": "必须／必需"
+      },
+      {
+        "id": "C",
+        "textMd": "必需／必须"
+      },
+      {
+        "id": "D",
+        "textMd": "必须／必须"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。第一空修饰佩戴动作，应用必须。",
+      "B": "正确。前空修饰动作，表示一定要；后空表示不可缺少的物品。",
+      "C": "错误。两词的词性搭配都颠倒。",
+      "D": "错误。第二空修饰用品，应用必需。"
+    },
+    "explanationMd": "**答案：B。**\n\n正确。前空修饰动作，表示一定要；后空表示不可缺少的物品。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先判断句间关系和搭配，再用程度、范围及证据强弱排除。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "逻辑填空"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "逻辑填空"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-028",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "填空 · 截至与截止",
+    "promptMd": "**阅读材料**\n\n____周五中午，已收到80份申请；本轮报名于周五18时____。\n\n依次填入空缺最恰当的一项是？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "截至／截至"
+      },
+      {
+        "id": "B",
+        "textMd": "截止／截止"
+      },
+      {
+        "id": "C",
+        "textMd": "截至／截止"
+      },
+      {
+        "id": "D",
+        "textMd": "截止／截至"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。第二空需要表示结束的截止。",
+      "B": "错误。第一空与“周五中午”搭配应用截至。",
+      "C": "正确。截至后接具体时间点；截止可表示活动到期结束。",
+      "D": "错误。前空带时间界限应用截至，后空不适用截至。"
+    },
+    "explanationMd": "**答案：C。**\n\n正确。截至后接具体时间点；截止可表示活动到期结束。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先判断句间关系和搭配，再用程度、范围及证据强弱排除。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "逻辑填空"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "逻辑填空"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-029",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "填空 · 不但与反而",
+    "promptMd": "**阅读材料**\n\n新流程没有缩短等待时间，____因为重复审批增加了两天。\n\n依次填入空缺最恰当的一项是？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "不但"
+      },
+      {
+        "id": "B",
+        "textMd": "即使"
+      },
+      {
+        "id": "C",
+        "textMd": "从而"
+      },
+      {
+        "id": "D",
+        "textMd": "反而"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。不但需要递进结构，这里前句是否定预期。",
+      "B": "错误。即使引出让步假设，不是已发生反向结果。",
+      "C": "错误。从而通常承接符合前因的结果，本句突出反向。",
+      "D": "正确。结果与预期相反，用反而承接。"
+    },
+    "explanationMd": "**答案：D。**\n\n正确。结果与预期相反，用反而承接。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先判断句间关系和搭配，再用程度、范围及证据强弱排除。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "逻辑填空"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "逻辑填空"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-030",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "填空 · 程度与证据",
+    "promptMd": "**阅读材料**\n\n样本仅来自一家门店，因此这项发现可作为进一步研究的____，尚不足以构成全行业的____。\n\n依次填入空缺最恰当的一项是？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "线索／定论"
+      },
+      {
+        "id": "B",
+        "textMd": "定论／线索"
+      },
+      {
+        "id": "C",
+        "textMd": "保证／事实"
+      },
+      {
+        "id": "D",
+        "textMd": "标准／猜测"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。小样本提供线索，证据不足不能上升为行业定论。",
+      "B": "错误。把证据强弱顺序颠倒。",
+      "C": "错误。保证的语气过强，后空事实也不对应行业结论。",
+      "D": "错误。单一门店结果不足以作统一标准。"
+    },
+    "explanationMd": "**答案：A。**\n\n正确。小样本提供线索，证据不足不能上升为行业定论。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先判断句间关系和搭配，再用程度、范围及证据强弱排除。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "逻辑填空"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "逻辑填空"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-031",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "填空 · 关联词条件",
+    "promptMd": "**阅读材料**\n\n本团队的快速恢复流程必须依赖事先备份的配置。____提前备份了配置，____在升级异常时快速恢复；不过，有备份也仍可能因设备损坏而无法快速恢复。\n\n依次填入空缺最恰当的一项是？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "因为／所以必然"
+      },
+      {
+        "id": "B",
+        "textMd": "只有／才可能"
+      },
+      {
+        "id": "C",
+        "textMd": "只要／就必然"
+      },
+      {
+        "id": "D",
+        "textMd": "无论／都一定"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。必然语气超出后半句的限制。",
+      "B": "正确。强调备份作为题定快速恢复前提，同时保留“可能”不作充分保证。",
+      "C": "错误。必然将前提夸大为成功的充分保证。",
+      "D": "错误。无论与提前备份的明确条件冲突。"
+    },
+    "explanationMd": "**答案：B。**\n\n正确。强调备份作为题定快速恢复前提，同时保留“可能”不作充分保证。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先判断句间关系和搭配，再用程度、范围及证据强弱排除。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "逻辑填空"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "逻辑填空"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-032",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "填空 · 审慎与武断",
+    "promptMd": "**阅读材料**\n\n面对相互矛盾的调查结果，团队没有____地下结论，而是先核对样本和口径，再作____判断。\n\n依次填入空缺最恰当的一项是？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "全面／片面"
+      },
+      {
+        "id": "B",
+        "textMd": "客观／武断"
+      },
+      {
+        "id": "C",
+        "textMd": "草率／审慎"
+      },
+      {
+        "id": "D",
+        "textMd": "审慎／草率"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。先否定全面后肯定片面，不符合求证过程。",
+      "B": "错误。先否定客观后肯定武断，与材料相反。",
+      "C": "正确。先否定仓促结论，再肯定核对证据后的谨慎判断。",
+      "D": "错误。褒贬与语境正好相反。"
+    },
+    "explanationMd": "**答案：C。**\n\n正确。先否定仓促结论，再肯定核对证据后的谨慎判断。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先判断句间关系和搭配，再用程度、范围及证据强弱排除。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "逻辑填空"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "逻辑填空"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-033",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "排序 · 指代与因此",
+    "promptMd": "**阅读材料**\n\n①因此，团队决定先统一编号规则。\n\n②同一批物料在两个系统中使用了不同编号。\n\n③随后，才将历史记录对应迁移。\n\n④这使对账人员难以确认两条记录是否指向同一物料。\n\n将四句排成连贯段落，顺序最合适的是？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "①②④③"
+      },
+      {
+        "id": "B",
+        "textMd": "②①③④"
+      },
+      {
+        "id": "C",
+        "textMd": "④②①③"
+      },
+      {
+        "id": "D",
+        "textMd": "②④①③"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。因此在首句缺少原因。",
+      "B": "错误。④应先说明问题后果，不能放在迁移完成后解释。",
+      "C": "错误。“这”在首句没有可回指内容。",
+      "D": "正确。②提出问题，④“这”回指，①因此给对策，③随后接执行。"
+    },
+    "explanationMd": "**答案：D。**\n\n正确。②提出问题，④“这”回指，①因此给对策，③随后接执行。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找不能作首句的指代词/关联词，再锁定紧密句对，最后核对结论位置。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "句子排序"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "句子排序"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-034",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "排序 · 对照转折",
+    "promptMd": "**阅读材料**\n\n①但这种办法只适合需求稳定的产品。\n\n②对于波动较大的产品，则需要保留调整空间。\n\n③固定排产能够减少频繁切换带来的损耗。\n\n④因此，企业应先区分产品特点，再选择排产方式。\n\n将四句排成连贯段落，顺序最合适的是？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "③①②④"
+      },
+      {
+        "id": "B",
+        "textMd": "①③②④"
+      },
+      {
+        "id": "C",
+        "textMd": "③②④①"
+      },
+      {
+        "id": "D",
+        "textMd": "④③①②"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。③介绍办法，①限定，②对照另一情况，④归纳决策。",
+      "B": "错误。“这种办法”在首句缺少所指。",
+      "C": "错误。结论之后才补核心限制，论证断裂。",
+      "D": "错误。先给结论再接因此式前文结构不合本组衔接。"
+    },
+    "explanationMd": "**答案：A。**\n\n正确。③介绍办法，①限定，②对照另一情况，④归纳决策。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找不能作首句的指代词/关联词，再锁定紧密句对，最后核对结论位置。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "句子排序"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "句子排序"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-035",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "排序 · 实验步骤",
+    "promptMd": "**阅读材料**\n\n①再将相同指标用于两个方案。\n\n②最后根据结果比较各自的适用范围。\n\n③比较前先确定统一评价指标。\n\n④如此才能避免因评价标准不同而误判。\n\n将四句排成连贯段落，顺序最合适的是？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "④③①②"
+      },
+      {
+        "id": "B",
+        "textMd": "③①②④"
+      },
+      {
+        "id": "C",
+        "textMd": "①③②④"
+      },
+      {
+        "id": "D",
+        "textMd": "③②①④"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。如此放首句缺少所指做法。",
+      "B": "正确。先定标准，再应用，最后比较，④如此总结方法意义。",
+      "C": "错误。再将用于首句，步骤前提缺失。",
+      "D": "错误。比较结果先于应用指标，次序倒置。"
+    },
+    "explanationMd": "**答案：B。**\n\n正确。先定标准，再应用，最后比较，④如此总结方法意义。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找不能作首句的指代词/关联词，再锁定紧密句对，最后核对结论位置。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "句子排序"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "句子排序"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-036",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "排序 · 由例归纳",
+    "promptMd": "**阅读材料**\n\n①例如，原本用于仓库盘点的识别工具，也能辅助设备巡检。\n\n②技术的应用价值常在跨场景迁移中扩大。\n\n③不过，新场景的光照和遮挡条件仍需重新验证。\n\n④可见，迁移既带来机会，也提出新的适配要求。\n\n将四句排成连贯段落，顺序最合适的是？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "②③④①"
+      },
+      {
+        "id": "B",
+        "textMd": "③②①④"
+      },
+      {
+        "id": "C",
+        "textMd": "②①③④"
+      },
+      {
+        "id": "D",
+        "textMd": "①④②③"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。例如的具体证据被挪到总结之后。",
+      "B": "错误。不过在开头缺少转折对象。",
+      "C": "正确。②总述，①例如举例，③补充限制，④综合机会与要求。",
+      "D": "错误。综合结论过早，限制被放在结论之后。"
+    },
+    "explanationMd": "**答案：C。**\n\n正确。②总述，①例如举例，③补充限制，④综合机会与要求。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先找不能作首句的指代词/关联词，再锁定紧密句对，最后核对结论位置。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "句子排序"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "句子排序"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-037",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "论证 · 削弱替代解释",
+    "promptMd": "**阅读材料**\n\n某门店增加夜间营业后，当月销售额上升。负责人据此认为，销售增长主要由延长营业造成。\n\n以下哪项若为真，最能削弱上述因果判断？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "该门店夜间使用节能灯"
+      },
+      {
+        "id": "B",
+        "textMd": "店员普遍希望增加休息时间"
+      },
+      {
+        "id": "C",
+        "textMd": "其他城市门店使用不同货架"
+      },
+      {
+        "id": "D",
+        "textMd": "该月附近大型活动带来大量客流，日间销售也同步显著增加"
+      }
+    ],
+    "correctOptionIds": [
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "错误。照明能耗与销售增长原因联系弱。",
+      "B": "错误。员工休息偏好不能直接解释销售增长。",
+      "C": "错误。异地货架与本店增长无直接证据联系。",
+      "D": "正确。提供同时影响增长的重要替代原因，削弱主要归因。"
+    },
+    "explanationMd": "**答案：D。**\n\n正确。提供同时影响增长的重要替代原因，削弱主要归因。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先拆出结论与证据，优先寻找直接影响二者联系的选项。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "medium",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "论证分析"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "论证分析"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-038",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "论证 · 加强对照证据",
+    "promptMd": "**阅读材料**\n\n团队上线自动提醒后，逾期任务比例下降。负责人推测提醒功能帮助减少逾期。\n\n哪项新增证据最能加强这一推测？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "相近任务随机分组，使用提醒组逾期比例低于未使用组，其他流程相同"
+      },
+      {
+        "id": "B",
+        "textMd": "所有员工都喜欢提醒页面的配色"
+      },
+      {
+        "id": "C",
+        "textMd": "公司当月发布了新品牌标志"
+      },
+      {
+        "id": "D",
+        "textMd": "提醒功能开发花费较少"
+      }
+    ],
+    "correctOptionIds": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "正确。随机对照且流程相同，减少其他原因干扰，更支持功能效果。",
+      "B": "错误。偏好不等于逾期结果改善。",
+      "C": "错误。品牌标志与提醒效果无直接关系。",
+      "D": "错误。开发成本不能证明减少逾期。"
+    },
+    "explanationMd": "**答案：A。**\n\n正确。随机对照且流程相同，减少其他原因干扰，更支持功能效果。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先拆出结论与证据，优先寻找直接影响二者联系的选项。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "论证分析"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "论证分析"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-039",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "论证 · 必要假设",
+    "promptMd": "**阅读材料**\n\n一项推荐系统根据过去购买记录推荐商品。公司认为它能帮助新用户更快找到合适商品，因此决定只使用购买历史作为推荐输入。\n\n这一推理最依赖哪项尚未证明的假设？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "推荐界面必须使用蓝色"
+      },
+      {
+        "id": "B",
+        "textMd": "新用户在需要推荐时已有足够且相关的购买历史"
+      },
+      {
+        "id": "C",
+        "textMd": "所有商品价格都不会变化"
+      },
+      {
+        "id": "D",
+        "textMd": "老用户从不需要推荐"
+      }
+    ],
+    "correctOptionIds": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "错误。界面颜色不是论证成立条件。",
+      "B": "正确。仅用购买历史帮助新用户，必须能获得足够输入，冷启动是关键缺口。",
+      "C": "错误。价格恒定不是由历史生成推荐的必要条件。",
+      "D": "错误。老用户需求与能否服务新用户无逻辑必然关系。"
+    },
+    "explanationMd": "**答案：B。**\n\n正确。仅用购买历史帮助新用户，必须能获得足够输入，冷启动是关键缺口。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先拆出结论与证据，优先寻找直接影响二者联系的选项。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "论证分析"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "论证分析"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  },
+  {
+    "id": "ADAPTED-ASSESS-VERBAL-040",
+    "contentVersion": 1,
+    "topicId": "15",
+    "subtopicId": "verbal-comprehension",
+    "type": "single_choice",
+    "title": "论证 · 论证类比边界",
+    "promptMd": "**阅读材料**\n\n甲团队减少审批层级后交付变快。乙团队处理高风险合规业务，负责人直接主张照搬甲的方案，理由是两队人数相同。\n\n最关键的论证问题是什么？",
+    "options": [
+      {
+        "id": "A",
+        "textMd": "没有说明甲团队办公楼的高度"
+      },
+      {
+        "id": "B",
+        "textMd": "没有证明所有团队都会提速"
+      },
+      {
+        "id": "C",
+        "textMd": "以人数相同代替业务风险与审批目的的可比性"
+      },
+      {
+        "id": "D",
+        "textMd": "没有证明两队员工年龄相同"
+      }
+    ],
+    "correctOptionIds": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "错误。楼高与审批方案的适用性无关。",
+      "B": "错误。只需论证乙是否适用，不必证明所有团队。",
+      "C": "正确。人数相同不是审批方案可迁移的关键相似点，业务风险差异可能改变效果与代价。",
+      "D": "错误。年龄相同不是该类比的核心必要条件。"
+    },
+    "explanationMd": "**答案：C。**\n\n正确。人数相同不是审批方案可迁移的关键相似点，业务风险差异可能改变效果与代价。 本题应以给定材料的范围、条件和语气为准；可以合理概括，但不能补入材料未给出的因果、全称或必然关系。\n\n**快速方法：**先拆出结论与证据，优先寻找直接影响二者联系的选项。",
+    "commonMistakes": [
+      "将材料的局部结论扩大成所有情形。",
+      "用个人经验代替文本证据，忽略限定词。"
+    ],
+    "difficulty": "hard",
+    "estimatedMinutes": 1.5,
+    "tags": [
+      "企业通用能力200题",
+      "言语理解",
+      "论证分析"
+    ],
+    "reviewStatus": "verified",
+    "assessment": {
+      "category": "verbal",
+      "skill": "论证分析"
+    },
+    "source": {
+      "kind": "firsthand_recall",
+      "evidenceGrade": "B",
+      "questionFidelity": "topic_only_reconstruction",
+      "url": "https://www.nowcoder.com/feed/main/detail/7d420b4be4a1414790a1b064c60a929d",
+      "sourceClaimVerification": "checked",
+      "contentType": "adapted_assessment",
+      "typeEvidenceOnly": true,
+      "note": "公开个人测评笔经仅支持言语理解题型/作答方式，不包含本题具体条件、材料或答案。本题文字、数据、图形、选项及解析均独立重构，仅作日常练习，非官方样题、非企业原题，未经心理测量标定。2026-11-30核对来源。"
+    }
+  }
+]

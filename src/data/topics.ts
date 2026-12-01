@@ -68,8 +68,10 @@ export const topics: Topic[] = [
     { id: 'mmcm-pll', name: 'MMCM / PLL' }, { id: 'io', name: 'I/O' }, { id: 'ddr', name: 'DDR' }, { id: 'timing', name: 'Timing' },
   ] },
   { id: '15', name: '智力 / 概率 / 行测 / 综合', englishName: 'Reasoning & Mathematics', priority: 'role-specific', subtopics: [
+    { id: 'graphic-reasoning', name: '图形推理' }, { id: 'data-analysis', name: '资料分析' },
+    { id: 'verbal-comprehension', name: '言语理解' }, { id: 'spatial-reasoning', name: '空间推理' },
     { id: 'sequences', name: '数列' }, { id: 'logic-reasoning', name: '逻辑推理' },
-    { id: 'probability', name: '概率' }, { id: 'mathematics', name: '通用数学' },
+    { id: 'probability', name: '概率' }, { id: 'mathematics', name: '数字推理及数量关系' },
   ] },
 ];
 

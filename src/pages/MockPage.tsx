@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { questions } from '../data/question-bank';
 import { topics } from '../data/topics';
-import { buildMockPaper, isBlankMockAnswer, mockReviewDraftId, type MockSession } from '../domain/mock-session';
+import { buildAssessmentPaper, buildMockPaper, isBlankMockAnswer, mockReviewDraftId, type MockSession } from '../domain/mock-session';
 import { gradeAnswer, isManual } from '../domain/grading';
 import type { SelfGrade } from '../domain/practice';
 import { canonical } from '../domain/snapshots';
@@ -38,8 +38,14 @@ function MockBuilder() {
     try { const session = await store.startExam(buildMockPaper(pool, Number(count)), timed ? Number(minutes) : undefined); await refresh(); navigate(`/mock/${session.id}`); }
     catch (e) { setError(errorText(e)); } finally { setBusy(false); }
   }
+  async function startAssessment() {
+    setBusy(true); setError('');
+    try { const session = await store.startExam(buildAssessmentPaper(questions), 30); await refresh(); navigate(`/mock/${session.id}`); }
+    catch (e) { setError(errorText(e)); } finally { setBusy(false); }
+  }
   return <><header className="page-heading"><p className="eyebrow">MOCK EXAM</p><h1>模拟练习</h1><p>选好范围，完成一份自己的模拟卷。交卷后统一看答案、复盘和自评。</p></header>
     {error && <p className="error-banner" role="alert">{error}</p>}
+    <section className="panel"><h2>企业通用能力 · 30题限时练习</h2><p>按顺序抽取言语理解、资料分析、图形推理各10题，总限时30分钟。建议每部分用10分钟；当前按整卷计时，可以回看和修改已答题。</p><p>参考公开笔经设计，非北森或任何公司的官方考试配置，也不是自适应测评。交卷后查看解析、错题和正确率。</p><button className="button primary" disabled={busy} onClick={() => { void startAssessment(); }}>开始通用能力模拟 · 30题 / 30分钟</button></section>
     <section className="panel"><h2>组成一份模拟卷</h2><fieldset disabled={busy}><legend>知识专题（不选表示全部）</legend><div className="mock-topics">{topics.filter(t => questions.some(q => q.topicId === t.id)).map(t => <label className="inline-check" key={t.id}><input type="checkbox" checked={selected.includes(t.id)} onChange={() => setSelected(selected.includes(t.id) ? selected.filter(id => id !== t.id) : [...selected, t.id])} />{t.name}</label>)}</div></fieldset><div className="mock-settings"><div><label htmlFor="mock-count">题量（1–100）</label><input id="mock-count" type="number" min={1} max={100} value={count} disabled={busy} onChange={e => setCount(e.target.value)} /></div><label className="inline-check"><input type="checkbox" checked={timed} disabled={busy} onChange={e => setTimed(e.target.checked)} />限时考试</label>{timed && <div><label htmlFor="mock-minutes">考试时长（分钟）</label><input id="mock-minutes" type="number" min={1} max={240} value={minutes} disabled={busy} onChange={e => setMinutes(e.target.value)} /></div>}</div><p role="status">范围内共 {pool.length} 道题，本次随机抽取 {amount} 道，不重复凑数。</p><p className="notice">作答自动保存到本机。限时从开始时计算，离开或关闭页面不暂停；到期按最后成功保存的答案交卷。考试期间暂时隐藏解析、历史、笔记和其他练习入口。</p><button className="button primary" disabled={busy || !valid || !amount} onClick={() => { void start(); }}>{busy ? '正在保存试卷……' : `开始 ${amount} 题${timed ? ` · ${minutes} 分钟` : ' · 不限时'}`}</button></section>
     <section className="panel"><h2>考试记录</h2>{!state.data.sessions.length && <p>还没有模拟考试记录。</p>}<div className="mock-history">{[...state.data.sessions].sort((a, b) => b.startedAt.localeCompare(a.startedAt)).map(s => <Link className="mock-history-row" to={`/mock/${s.id}`} key={s.id}><div><strong>{new Date(s.startedAt).toLocaleString()}</strong><p>{s.questionKeys.length} 题 · {s.deadlineAt ? '限时' : '不限时'} · {s.status === 'active' ? '未交卷' : s.status === 'expired' ? '已到期交卷' : '已交卷'}</p></div><span>{s.status === 'active' ? '继续考试' : '查看结果'} →</span></Link>)}</div></section>
   </>;

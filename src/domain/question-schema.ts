@@ -14,6 +14,8 @@ const sourceSchema = z.object({
   inspiredByUrl: z.url({ protocol: /^https?$/ }).optional(),
   sourceClaimVerification: z.enum(['checked', 'not_rechecked', 'not_applicable']),
   note: z.string().trim().min(1).optional(),
+  contentType: z.enum(['public_past_paper', 'official_sample', 'candidate_recall', 'adapted_assessment', 'original_mock']).optional(),
+  typeEvidenceOnly: z.boolean().optional(),
 });
 
 const text = z.string().trim().min(1);
@@ -32,6 +34,7 @@ const base = {
   estimatedMinutes: z.number().positive().optional(),
   reviewStatus: z.enum(['verified', 'needs_review']),
   source: sourceSchema,
+  assessment: z.object({ category: z.enum(['graphic', 'data', 'verbal', 'numerical', 'logic', 'spatial']), skill: text, materialId: text.optional() }).optional(),
 };
 const choice = {
   options: z.array(z.object({ id: text, textMd: text })).min(2),
@@ -61,6 +64,15 @@ export const questionSchema = z.discriminatedUnion('type', [
     issue('未知的专题或子专题');
   }
   const source = question.source;
+  if (source.typeEvidenceOnly && source.questionFidelity !== 'topic_only_reconstruction') {
+    issue('仅有题型证据不能声称原题或题面转述');
+  }
+  if (source.contentType === 'adapted_assessment' && (!source.typeEvidenceOnly || source.questionFidelity !== 'topic_only_reconstruction')) {
+    issue('测评题型改编必须明确仅有题型证据');
+  }
+  if (question.assessment && (question.topicId !== '15' || !source.contentType)) {
+    issue('通用能力题应归入现有15专题并明确来源类型');
+  }
   if (source.questionFidelity === 'self_authored') {
     if (source.kind !== 'self_authored' || source.evidenceGrade !== 'none' || source.company || source.sourceClaimVerification !== 'not_applicable') {
       issue('原创题不得关联公司或来源证据等级');
