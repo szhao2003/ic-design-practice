@@ -13,7 +13,7 @@ CATA='https://www.beisen.com/product/evaluation/cata/'
 
 def svg(name,body,w=700,h=180,label='练习图形'):
     # No scripts, external fonts, remote assets or SVG foreignObject.
-    doc=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{html.escape(label,quote=True)}"><title>{html.escape(label)}</title><rect width="{w}" height="{h}" fill="white"/><g stroke="#172b4d" stroke-width="2" fill="none" stroke-linejoin="round">{body}</g></svg>'
+    doc=f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{html.escape(label,quote=True)}"><title>{html.escape(label)}</title><rect width="{w}" height="{h}" fill="white"/><g stroke="#172b4d" stroke-width="2" fill="none" stroke-linejoin="round">{body}</g></svg>'
     (ASSETS/(name+'.svg')).write_text(doc,encoding='utf-8')
     return f'/diagrams/aptitude/{name}.svg'
 def image(path,alt):return f'\n\n![{alt}]({path})\n\n'
