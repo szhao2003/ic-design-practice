@@ -1,7 +1,7 @@
 {
   "name": "ic-design-practice",
   "private": true,
-  "version": "1.32.0",
+  "version": "1.33.0",
   "type": "module",
   "engines": {
     "node": ">=22.12.0"
@@ -15,7 +15,8 @@
     "test:rtl": "node scripts/test-rtl.mjs",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "test:python": "node scripts/test-python-reference.mjs"
+    "test:python": "node scripts/test-python-reference.mjs",
+    "lint:rtl": "node scripts/lint-rtl.mjs"
   },
   "dependencies": {
     "idb": "^8.0.4",

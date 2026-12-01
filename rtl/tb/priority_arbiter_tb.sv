@@ -16,4 +16,5 @@ module tb;
     end
     $display("PASS priority_arbiter: all 16 inputs incl zero and competing requests"); $finish;
   end
+  initial begin #1000; $fatal(1,"timeout"); end
 endmodule

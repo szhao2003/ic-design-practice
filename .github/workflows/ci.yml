@@ -34,6 +34,8 @@ jobs:
         run: npm run test:python
       - name: Install HDL simulator
         run: sudo apt-get update && sudo apt-get install -y iverilog verilator
+      - name: Lint published RTL modules
+        run: npm run lint:rtl
       - name: Simulate all published reference modules
         run: npm run test:rtl
       - run: npm run build

@@ -1,0 +1,35 @@
+{
+  "id": "ORIGINAL-CDC-0005",
+  "contentVersion": 3,
+  "topicId": "06",
+  "subtopicId": "cdc-reset",
+  "type": "rtl_coding",
+  "title": "异步断言与同步释放复位",
+  "promptMd": "编写 reset_release，端口 clk、arst_n、rst_n。外部低有效 arst_n 异步断言，使 rst_n 低；释放后经两个目的时钟上升沿再使 rst_n 高。无其他写进程，假定复位已断言过。给出 RTL 和理想逐沿说明，并说明多时钟域的使用边界。",
+  "explanationMd": "**异步拉低，目的时钟两沿后释放。**\n\n两个同步寄存器都接外部 arst_n，低电平时不等待时钟就清成 00。arst_n 变高不会立刻让输出变高，只会允许后续时钟向寄存器移入 1。\n\n| 时刻 | pipe[1:0] | rst_n |\n|---|---|---:|\n| arst_n=0 | 00 | 0 |\n| 释放后的第一个上升沿 | 01 | 0 |\n| 释放后的第二个上升沿 | 11 | 1 |\n\n输出只取末级，避免直接使用可能受释放时刻影响的第一级。若时钟停住，复位仍可异步断言，但不会自行释放。每个时钟域需要自己的释放同步器；同一域复位网络还要满足扇出、偏斜及库时序要求。此理想表不保证物理亚稳态总能在固定两沿内结束。",
+  "difficulty": "medium",
+  "tags": [
+    "rdc-reset",
+    "CDC / Reset"
+  ],
+  "estimatedMinutes": 15,
+  "reviewStatus": "verified",
+  "source": {
+    "kind": "self_authored",
+    "evidenceGrade": "none",
+    "questionFidelity": "self_authored",
+    "sourceClaimVerification": "not_applicable"
+  },
+  "commonMistakes": [
+    "直接将外部复位释放送给整个目的域。",
+    "输出误取第一级，少了一拍释放延迟。",
+    "在多个时钟域共用同一个域的同步释放结果。"
+  ],
+  "referenceAnswerMd": "arst_n 是外部异步低有效复位，rst_n 是本目的域的释放同步输出。两级寄存器依次移入 1。\n\n```systemverilog\nmodule reset_release (\n  input  logic clk,\n  input  logic arst_n,\n  output logic rst_n\n);\n  (* ASYNC_REG = \"TRUE\" *) logic [1:0] pipe;\n\n  // Assertion clears both stages without waiting for clk.\n  // Release shifts in ones: 00 -> 01 -> 11 on two destination edges.\n  always_ff @(posedge clk or negedge arst_n) begin\n    if (!arst_n) begin\n      pipe <= 2'b00;\n    end else begin\n      pipe <= {pipe[0], 1'b1};\n    end\n  end\n\n  assign rst_n = pipe[1];\nendmodule\n```\n\n下面按数据流、边界与采样沿解释这份实现。参考实现并非唯一正确写法；网页仍使用人工自评，不执行提交的用户代码。",
+  "rubric": [
+    "异步低有效敏感事件与两级状态清零正确。",
+    "释放时逐级移入 1，输出取第二级。",
+    "给出 00→01→11 的逐沿关系。",
+    "说明每域独立、时钟必须运行，物理实现仍需检查。"
+  ]
+}

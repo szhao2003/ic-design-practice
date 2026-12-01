@@ -10,7 +10,7 @@ describe('采样复位与状态机',()=>{
   expect(questions.filter(q=>!/^ADAPTED-(CODEC|BUSTIMING|VERIFYPOWER|ARCHTOOLS|STARTER|TIMINGSTART|OPPREC|EXAMBASE|EXAMSV|DESIGNEXAM|DVBASE|ASSESS)-/.test(q.id))).toHaveLength(168);
   const batch=questions.filter(q=>q.id.startsWith('ADAPTED-SAMPLING-'));
   expect(batch).toHaveLength(6);
-  for(const q of batch){expect(q.contentVersion).toBe(1);expect(q.source.questionFidelity).toBe('topic_only_reconstruction');expect(q.source.company).toBeUndefined();expect(q.tags).toContain('采样复位与状态机');}
+  for(const q of batch){expect(q.contentVersion).toBe(q.type === 'rtl_coding' ? 2 : 1);expect(q.source.questionFidelity).toBe('topic_only_reconstruction');expect(q.source.company).toBeUndefined();expect(q.tags).toContain('采样复位与状态机');}
  });
  it('网页完整边沿RTL与仿真源码一致且使用人工自评',()=>{
   const q=get('EDGE-0001');if(q.type!=='rtl_coding')throw Error('type');

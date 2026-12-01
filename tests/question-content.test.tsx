@@ -11,7 +11,7 @@ describe('解析 Markdown 显示', () => {
   });
   it('围栏代码保持代码文本，不将其中的竖线解析为表格', () => {
     const html = renderToStaticMarkup(<RichText text={'```systemverilog\nassign y = a | b;\n```'} />);
-    expect(html).toContain('language-systemverilog'); expect(html).toContain('assign y = a | b;');
+    expect(html).toContain('language-systemverilog'); expect(html.replace(/<[^>]+>/g, '')).toContain('assign y = a | b;');
     expect(html).not.toContain('<table>');
   });
   it('原始 HTML 和危险链接不因表格支持而执行', () => {

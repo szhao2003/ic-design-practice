@@ -3,6 +3,7 @@ import remarkGfm from 'remark-gfm';
 import type { Question } from '../domain/question-schema';
 import { displaySourceNote } from '../domain/source-presentation';
 import { useRef, useState, type ReactNode } from 'react';
+import { SystemVerilogCode } from './SystemVerilogCode';
 
 function CodeBlock({ children, canCopy }: { children: ReactNode; canCopy: boolean }) {
   const ref = useRef<HTMLPreElement>(null);
@@ -26,7 +27,7 @@ export function sourceLabel(question: Question) {
   return { self_authored: '原创专项题', topic_only_reconstruction: '公开笔经考点改编｜非原题', paraphrased_from_source: '公开笔经题目转述', verbatim_verified: '可核实原题摘录' }[question.source.questionFidelity];
 }
 export function RichText({ text, copyCode = false }: { text: string; copyCode?: boolean }) {
-  return <div className="rich-text"><Markdown skipHtml remarkPlugins={[remarkGfm]} components={{ pre: ({ children }) => <CodeBlock canCopy={copyCode}>{children}</CodeBlock>, a: ({ children, href }) => <a href={href} target="_blank" rel="noreferrer">{children}</a>, table: ({ children }) => <div className="markdown-table" role="region" aria-label="题目表格" tabIndex={0}><table>{children}</table></div>, img: ({ src, alt }) => src && !/^(?:https?:)?\/\//.test(src) ? <figure className={src.includes('/diagrams/content-v15/') ? 'timing-figure' : src.includes('/diagrams/aptitude/') ? 'assessment-figure' : undefined}><img src={src.startsWith('/') ? `${import.meta.env.BASE_URL}${src.replace(/^\//, '')}${src.includes('/diagrams/aptitude/') ? '?rev=2' : ''}` : src} alt={alt || '题目配图'} /></figure> : <span>{alt || '外部配图未加载'}</span> }}>{text}</Markdown></div>;
+  return <div className="rich-text"><Markdown skipHtml remarkPlugins={[remarkGfm]} components={{ pre: ({ children }) => <CodeBlock canCopy={copyCode}>{children}</CodeBlock>, code: ({ children, className }) => /\blanguage-(systemverilog|verilog|sv)\b/.test(className || '') ? <SystemVerilogCode source={String(children)} className={className} /> : <code className={className}>{children}</code>, a: ({ children, href }) => <a href={href} target="_blank" rel="noreferrer">{children}</a>, table: ({ children }) => <div className="markdown-table" role="region" aria-label="题目表格" tabIndex={0}><table>{children}</table></div>, img: ({ src, alt }) => src && !/^(?:https?:)?\/\//.test(src) ? <figure className={src.includes('/diagrams/content-v15/') ? 'timing-figure' : src.includes('/diagrams/aptitude/') ? 'assessment-figure' : undefined}><img src={src.startsWith('/') ? `${import.meta.env.BASE_URL}${src.replace(/^\//, '')}${src.includes('/diagrams/aptitude/') ? '?rev=2' : ''}` : src} alt={alt || '题目配图'} /></figure> : <span>{alt || '外部配图未加载'}</span> }}>{text}</Markdown></div>;
 }
 export function SourceDetails({ question }: { question: Question }) {
   const source = question.source;

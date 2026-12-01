@@ -10,7 +10,7 @@ describe('协议与计数边界',()=>{
   expect(questions.filter(q=>!/^ADAPTED-(SAMPLING|CODEC|BUSTIMING|VERIFYPOWER|ARCHTOOLS|STARTER|TIMINGSTART|OPPREC|EXAMBASE|EXAMSV|DESIGNEXAM|DVBASE|ASSESS)-/.test(q.id))).toHaveLength(162);
   const batch=questions.filter(q=>q.id.startsWith('ADAPTED-BOUNDARY-'));
   expect(batch).toHaveLength(6);
-  for(const q of batch){expect(q.contentVersion).toBe(1);expect(q.source.questionFidelity).toBe('topic_only_reconstruction');expect(q.source.company).toBeUndefined();expect(q.tags).toContain('协议与计数边界');}
+  for(const q of batch){expect(q.contentVersion).toBe(q.type === 'rtl_coding' ? 2 : 1);expect(q.source.questionFidelity).toBe('topic_only_reconstruction');expect(q.source.company).toBeUndefined();expect(q.tags).toContain('协议与计数边界');}
  });
  it('网页去抖RTL等于维护侧源码且保持人工自评',()=>{
   const q=get('DEBOUNCE-0001');if(q.type!=='rtl_coding')throw Error('type');

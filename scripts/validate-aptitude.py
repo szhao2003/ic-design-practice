@@ -99,10 +99,16 @@ require(Counter(q['difficulty'] for q in batch)==dict(easy=60,medium=100,hard=40
 require(len({q['id'] for q in questions})==len(questions),'duplicate IDs')
 require(len({q['promptMd'] for q in batch})==200,'duplicate prompts')
 require(set(byid)=={m['id'] for m in models},'missing answer models')
-# Fixed pre-upgrade fingerprints prevent accidental edits/removals to all 266 old objects.
+# Fixed pre-upgrade fingerprints plus an explicit, versioned RTL editorial review.
+approved={r['id']:r for r in read(ROOT/'docs/rtl-review-approved.json')}
+require(len(approved)==21,'expected 21 explicitly reviewed RTL objects')
 for qid,digest in read(ROOT/'docs/aptitude-baseline.json').items():
     q=next((q for q in questions if q['id']==qid),None)
     raw=json.dumps(q,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
+    review=approved.get(qid)
+    if review:
+        require(review['oldHash']==digest and q is not None and q['type']=='rtl_coding' and q['topicId']=='06' and q['contentVersion']==review['newVersion']==review['oldVersion']+1,'unversioned RTL review '+qid)
+        digest=review['approvedHash']
     require(q is not None and hashlib.sha256(raw).hexdigest()==digest,'changed baseline question '+qid)
 
 # region, component, endpoint, interior-crossing, straight-only, curved-only, polygon sides, odd vertices
@@ -239,7 +245,7 @@ for q in batch:
     if q['assessment']['category'] in ['graphic','spatial']:
         contents=[(ROOT/'public'/re.search(r'\]\(([^)]+)\)',o['textMd']).group(1).lstrip('/')).read_text(encoding='utf-8') for o in q['options']]
         require(len(set(contents))==4,'identical visual options '+q['id'])
-print(f'PASS: {len(batch)} questions, {len(assets)} local SVGs, 266 unchanged baseline objects')
+print(f'PASS: {len(batch)} questions, {len(assets)} local SVGs, 245 unchanged baseline objects + 21 approved versioned RTL reviews')
 print('PASS: 70 exact-rational numeric models; 90 geometric/logic models; 40 verbal editorial records')
 print('Provenance: 200 type adaptations; 0 verified papers, official samples, faithful recalled items or original-mock labels')
 print('Difficulty: 60 easy / 100 medium / 40 hard. Model checks are not psychometric validation.')

@@ -33,6 +33,14 @@ module tb;
       end
     end
     step(0,1,0,0);step(0,0,1,255);step(0,0,1,255);step(0,0,1,0);step(0,0,1,1);step(0,0,1,1);
+    // Full legal 255-sample segments: transfer a 254-count old minimum,
+    // then independently accumulate a 254-count second distinct value.
+    step(0,1,1,77);
+    for(k=0;k<254;k++)step(0,0,1,255);
+    step(0,0,1,0);step(0,0,0,1);
+    step(0,1,0,0);step(0,0,1,0);
+    for(k=0;k<254;k++)step(0,0,1,255);
+    step(0,0,0,0);
     step(1,0,1,7);
     $display("stream_second8 PASS %0d edges vs histogram oracle",checks);$finish;
   end
