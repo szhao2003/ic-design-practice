@@ -55,7 +55,7 @@ describe('企业通用能力200题', () => {
       const html=[prompt,...options].join('');
       for(const match of html.matchAll(/src="([^"]+)"/g)) {
         expect(match[1]).not.toMatch(/^https?:/);
-        const suffix=match[1].slice(match[1].indexOf('diagrams/'));
+        const suffix=match[1].slice(match[1].indexOf('diagrams/')).split('?')[0];
         expect(existsSync(resolve('public',suffix))).toBe(true);
       }
     }
