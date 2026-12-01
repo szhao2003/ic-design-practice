@@ -41,7 +41,8 @@ describe('企业通用能力200题', () => {
       const prompt=renderToStaticMarkup(<RichText text={q.promptMd}/>);
       const options=q.options.map(o=>renderToStaticMarkup(<RichText text={o.textMd}/>));
       const explanation=renderToStaticMarkup(<ReferenceAnswer question={q}/>);
-      expect(explanation).toContain('快速方法');
+      expect(explanation).toContain('<strong>快速方法：</strong>');
+      expect(explanation).not.toContain('**快速方法');
       expect(explanation).toContain('逐项判断');
       const source=renderToStaticMarkup(<SourceDetails question={q}/>);
       expect(source).toContain('查看题型参考资料');
